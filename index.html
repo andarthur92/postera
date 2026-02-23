@@ -756,7 +756,10 @@
     }
     cur = to;
   }
-  function submit() {
+  const SUPABASE_URL = 'https://ofjkozqmqydtuxpqtmvl.supabase.co';
+  const SUPABASE_ANON_KEY = 'sb_publishable_tx7EAoahhH72C1xk-zZAUw_PmCCxEFP';
+
+  async function submit() {
     const email = document.getElementById('finalEmail').value;
     if (!email || !email.includes('@')) {
       const inp = document.getElementById('finalEmail');
@@ -764,12 +767,29 @@
       setTimeout(() => inp.style.borderColor = '', 1200);
       return;
     }
-    const payload = { email, q1: answers[0], q2: answers[1], q3: answers[2], created_at: new Date().toISOString() };
-    console.log('Waitlist entry:', payload);
-    // TODO: fetch('https://TON_PROJET.supabase.co/rest/v1/waitlist', { method:'POST', headers:{'Content-Type':'application/json','apikey':'TA_CLE','Authorization':'Bearer TA_CLE'}, body: JSON.stringify(payload) });
-    document.getElementById(`step${cur}`).classList.remove('active');
-    document.querySelector('.survey-progress').style.opacity = '0';
-    document.getElementById('success').style.display = 'block';
+
+    const payload = { email, q1: answers[0], q2: answers[1], q3: answers[2] };
+
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/waitlist`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': SUPABASE_ANON_KEY,
+          'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(`Supabase error: ${res.status}`);
+
+      document.getElementById(`step${cur}`).classList.remove('active');
+      document.querySelector('.survey-progress').style.opacity = '0';
+      document.getElementById('success').style.display = 'block';
+    } catch (err) {
+      console.error('Submit failed:', err);
+    }
   }
   function handleHeroSubmit(e) {
     e.preventDefault();
