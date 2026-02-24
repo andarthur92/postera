@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Postera — Publiez partout. Payez moins.</title>
-  <meta name="description" content="Le seul scheduler sans limite de canaux à 9€/mois. Publiez sur TikTok, Instagram, YouTube, LinkedIn, X et plus — sans payer par réseau.">
+  <title>Postera - Post once, on all your platforms.</title>
+  <meta name="description" content="The only social media scheduler with unlimited channels from 9€/month. Publish to TikTok, Instagram, YouTube, LinkedIn, X and more — without paying per network.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
@@ -41,9 +41,8 @@
     @keyframes pulse { 0%,100%{opacity:1}50%{opacity:0.4} }
     h1 { font-size: clamp(2.8rem, 7vw, 5.5rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; margin-bottom: 24px; animation: fadeUp 0.5s ease 0.08s both; }
     h1 .accent { color: var(--accent); }
-    .hero-sub { font-size: clamp(1.05rem, 2.2vw, 1.2rem); color: var(--muted); max-width: 580px; margin: 0 auto 12px; line-height: 1.65; animation: fadeUp 0.5s ease 0.15s both; }
+    .hero-sub { font-size: clamp(1.05rem, 2.2vw, 1.2rem); color: var(--muted); max-width: 580px; margin: 0 auto 48px; line-height: 1.65; animation: fadeUp 0.5s ease 0.15s both; }
     .hero-sub strong { color: var(--text2); font-weight: 600; }
-    .hero-sub-en { font-size: 0.9rem; color: rgba(136,136,128,0.65); font-style: italic; margin-bottom: 48px; animation: fadeUp 0.5s ease 0.2s both; }
 
     /* FORM */
     .hero-form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; animation: fadeUp 0.5s ease 0.25s both; margin-bottom: 16px; }
@@ -54,16 +53,11 @@
     .btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(37,99,235,0.25); }
     .form-note { font-size: 0.8rem; color: var(--muted); animation: fadeUp 0.5s ease 0.3s both; }
 
-    /* PLATFORMS — large logos */
+    /* PLATFORMS */
     .platforms-strip { margin-top: 72px; animation: fadeUp 0.5s ease 0.35s both; }
     .platforms-strip > p { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 28px; font-weight: 600; }
     .platforms-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 16px; }
-    .plat-pill {
-      display: flex; align-items: center; gap: 10px;
-      background: var(--surface); border: 1.5px solid var(--border2);
-      border-radius: 100px; padding: 10px 20px 10px 14px;
-      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-    }
+    .plat-pill { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1.5px solid var(--border2); border-radius: 100px; padding: 10px 20px 10px 14px; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
     .plat-pill:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.07); }
     .plat-pill svg, .plat-pill img { flex-shrink: 0; }
     .plat-pill span { font-size: 0.88rem; font-weight: 700; color: var(--text2); white-space: nowrap; }
@@ -84,6 +78,53 @@
     .pain-card h3 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 10px; }
     .pain-card p { font-size: 0.92rem; color: var(--muted); line-height: 1.65; }
     .pain-card p strong { color: var(--danger); font-weight: 600; }
+
+    /* DEMO SECTION */
+    .demo-section { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .demo-comparison { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; align-items: center; margin-top: 52px; }
+    .demo-panel { background: var(--surface); border: 1.5px solid var(--border2); border-radius: 20px; padding: 28px; }
+    .demo-panel.bad { border-color: rgba(220,74,45,0.2); }
+    .demo-panel.good { border-color: rgba(37,99,235,0.2); }
+    .demo-panel-header { margin-bottom: 20px; }
+    .demo-panel-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; padding: 5px 12px; border-radius: 6px; display: inline-block; }
+    .demo-panel-tag.bad { background: var(--danger-light); color: var(--danger); }
+    .demo-panel-tag.good { background: var(--accent-light); color: var(--accent); }
+    .workflow-step { display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .workflow-step:last-of-type { border-bottom: none; }
+    .wf-icon { width: 36px; height: 36px; min-width: 36px; background: var(--danger-light); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+    .wf-content { flex: 1; }
+    .wf-label { font-size: 0.88rem; font-weight: 700; margin-bottom: 3px; color: var(--text); }
+    .wf-tool { font-size: 0.82rem; color: var(--muted); }
+    .wf-cost { color: var(--danger); font-weight: 600; }
+    .demo-total { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .demo-total-label { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+    .demo-total-amount { font-size: 0.92rem; font-weight: 700; }
+    .demo-total-amount.bad { color: var(--danger); }
+    .demo-total-amount.good { color: var(--green); }
+    .demo-vs { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 16px; }
+    .demo-vs-line { width: 1px; height: 48px; background: var(--border2); }
+    .demo-vs-badge { background: var(--bg2); border: 1.5px solid var(--border2); color: var(--muted); font-size: 0.72rem; font-weight: 800; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .mock-ui { background: var(--bg); border: 1px solid var(--border2); border-radius: 14px; padding: 16px; }
+    .mock-topbar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .mock-dot { width: 28px; height: 28px; background: var(--accent); border-radius: 50%; flex-shrink: 0; }
+    .mock-topbar-text { flex: 1; font-size: 0.82rem; font-weight: 600; color: var(--text2); }
+    .mock-publish-btn { background: var(--accent); color: white; font-size: 0.7rem; font-weight: 700; padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
+    .mock-content-preview { margin-bottom: 14px; display: flex; flex-direction: column; gap: 6px; }
+    .mock-content-line { height: 8px; background: var(--border2); border-radius: 4px; }
+    .mock-content-line.long { width: 100%; }
+    .mock-content-line.medium { width: 72%; }
+    .mock-content-line.short { width: 48%; }
+    .mock-networks { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+    .mock-net-pill { font-size: 0.68rem; font-weight: 700; padding: 3px 9px; border-radius: 100px; }
+    .mock-net-pill.tiktok { background: #000; color: #fff; }
+    .mock-net-pill.insta { background: #e6683c; color: #fff; }
+    .mock-net-pill.x { background: #1a1a1a; color: #fff; }
+    .mock-net-pill.youtube { background: #FF0000; color: #fff; }
+    .mock-net-pill.linkedin { background: #0A66C2; color: #fff; }
+    .mock-net-pill.facebook { background: #1877F2; color: #fff; }
+    .mock-net-pill.more { background: var(--bg2); color: var(--muted); border: 1px solid var(--border2); }
+    .mock-status-row { font-size: 0.78rem; color: var(--green); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+    .mock-status-dot { width: 8px; height: 8px; min-width: 8px; background: var(--green); border-radius: 50%; }
 
     /* SOLUTION */
     .solution-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-top: 52px; }
@@ -170,6 +211,8 @@
     .btn-plan.custom:hover { background: #1d4ed8; }
     .x-note { font-size: 0.75rem; color: var(--muted); margin-top: 12px; text-align: center; }
     .x-note strong { color: var(--green); font-weight: 600; }
+    .plan-price-struck { font-size: 0.95rem; font-weight: 600; color: rgba(255,255,255,0.35); text-decoration: line-through; margin-bottom: 2px; }
+    .early-bird-note { font-size: 0.75rem; font-weight: 700; color: #4ade80; margin-top: 6px; }
 
     /* SURVEY */
     .survey-section { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -181,8 +224,7 @@
     .prog-bar.active { background: rgba(37,99,235,0.4); }
     .survey-step { display: none; animation: fadeUp 0.35s ease both; }
     .survey-step.active { display: block; }
-    .survey-q { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.025em; line-height: 1.3; margin-bottom: 6px; }
-    .survey-q-en { font-size: 0.85rem; color: rgba(136,136,128,0.7); font-style: italic; margin-bottom: 24px; }
+    .survey-q { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.025em; line-height: 1.3; margin-bottom: 24px; }
     .survey-options { display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; }
     .survey-option { display: flex; align-items: center; gap: 12px; padding: 13px 18px; border: 1.5px solid var(--border2); border-radius: 12px; cursor: pointer; transition: all 0.15s; font-family: var(--font); font-size: 0.9rem; font-weight: 500; color: var(--text); background: var(--bg); text-align: left; }
     .survey-option:hover { border-color: var(--accent); background: var(--accent-light); color: var(--accent); }
@@ -223,13 +265,34 @@
 
     /* ANIMATIONS */
     @keyframes fadeUp { from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)} }
+    #platform-cycling { display: inline-flex; align-items: center; gap: 0.15em; vertical-align: middle; transition: opacity 0.3s ease, transform 0.3s ease; }
+    #platform-cycle { display: inline-block; font-size: 0.5em; color: var(--text); letter-spacing: normal; }
+    #platform-icon { display: inline-flex; align-items: center; line-height: 0; }
+    #platform-icon svg { width: 0.75em; height: 0.75em; }
+    #platform-icon img { height: 0.75em; width: auto; }
     .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* LANGUAGE SWITCHER */
+    .lang-switcher { position: relative; }
+    .lang-btn { display: flex; align-items: center; gap: 6px; background: transparent; border: 1.5px solid var(--border2); color: var(--text); font-family: var(--font); font-size: 0.83rem; font-weight: 600; padding: 7px 12px; border-radius: 10px; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+    .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .lang-btn .lang-arrow { font-size: 0.65rem; color: var(--muted); transition: transform 0.2s; }
+    .lang-btn.open .lang-arrow { transform: rotate(180deg); }
+    .lang-dropdown { position: absolute; top: calc(100% + 8px); right: 0; background: var(--surface); border: 1.5px solid var(--border2); border-radius: 12px; padding: 6px; min-width: 170px; box-shadow: 0 8px 24px rgba(0,0,0,0.1); z-index: 200; display: none; }
+    .lang-dropdown.open { display: block; animation: fadeUp 0.15s ease both; }
+    .lang-option { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.85rem; font-weight: 500; color: var(--text2); transition: background 0.15s; width: 100%; background: transparent; border: none; font-family: var(--font); text-align: left; }
+    .lang-option:hover { background: var(--bg); }
+    .lang-option.active { background: var(--accent-light); color: var(--accent); font-weight: 700; }
+    .lang-flag { font-size: 1.1rem; line-height: 1; }
 
     /* RESPONSIVE */
     @media (max-width: 900px) {
       .pricing-grid { grid-template-columns: 1fr; max-width: 400px; }
       .solution-grid { grid-template-columns: 1fr; gap: 40px; }
+      .demo-comparison { grid-template-columns: 1fr; gap: 0; }
+      .demo-vs { flex-direction: row; padding: 16px 0; }
+      .demo-vs-line { width: 40px; height: 1px; }
     }
     @media (max-width: 768px) {
       nav { padding: 0 20px; }
@@ -245,9 +308,19 @@
 <nav>
   <a href="/" class="logo">Post<span>era</span></a>
   <div class="nav-right">
-    <a href="#pricing" class="nav-link">Tarifs</a>
-    <a href="#compare" class="nav-link">Comparatif</a>
-    <a href="#survey" class="nav-cta">Rejoindre la bêta →</a>
+    <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Pricing</a>
+    <a href="#compare" class="nav-link" data-i18n="nav.compare">Compare</a>
+    <div class="lang-switcher">
+      <button class="lang-btn" id="lang-btn" onclick="toggleLangDropdown()">🇬🇧 English <span class="lang-arrow">▾</span></button>
+      <div class="lang-dropdown" id="lang-dropdown">
+        <button class="lang-option active" data-lang="en" onclick="selectLang('en')"><span class="lang-flag">🇬🇧</span> English</button>
+        <button class="lang-option" data-lang="fr" onclick="selectLang('fr')"><span class="lang-flag">🇫🇷</span> Français</button>
+        <button class="lang-option" data-lang="es" onclick="selectLang('es')"><span class="lang-flag">🇪🇸</span> Español</button>
+        <button class="lang-option" data-lang="pt-BR" onclick="selectLang('pt-BR')"><span class="lang-flag">🇧🇷</span> Português (BR)</button>
+        <button class="lang-option" data-lang="de" onclick="selectLang('de')"><span class="lang-flag">🇩🇪</span> Deutsch</button>
+      </div>
+    </div>
+    <a href="#survey" class="nav-cta" data-i18n="nav.joinBeta">Join the beta →</a>
   </div>
 </nav>
 
@@ -255,18 +328,17 @@
 <section class="hero" id="home">
   <div class="hero-bg"></div>
   <div class="hero-inner">
-    <div class="badge"><span class="badge-dot"></span>Bêta privée ouverte</div>
-    <h1>Publiez <span class="accent">partout</span>,<br>sans la galère.</h1>
-    <p class="hero-sub">Gérer plusieurs réseaux sociaux, c'est <strong>chronophage, fragmenté et hors de prix</strong>. Postera centralise tout — <strong>canaux illimités, un prix fixe</strong>.</p>
-    <p class="hero-sub-en">All your social networks, one tool, from 9€/month.</p>
+    <div class="badge"><span class="badge-dot"></span><span data-i18n="hero.badge">Open Beta</span></div>
+    <h1><span data-i18n="hero.h1pre">Post once, on</span><br><span class="accent"><span id="platform-cycling"><span id="platform-icon"></span><span id="platform-cycle">TikTok</span></span></span></h1>
+    <p class="hero-sub" data-i18n-html="hero.sub">One tool, 10+ platforms — <strong>unlimited channels, no hidden fees.</strong> While others bill you per network, Postera gives you a single flat price, X included.</p>
     <form class="hero-form" id="heroForm" onsubmit="handleHeroSubmit(event)">
-      <input type="email" placeholder="votre@email.com" required>
-      <button type="submit" class="btn-primary">Rejoindre la waitlist →</button>
+      <input type="email" data-i18n-placeholder="hero.emailPlaceholder" placeholder="your@email.com" required>
+      <button type="submit" class="btn-primary" data-i18n="hero.cta">Join the waitlist →</button>
     </form>
-    <p class="form-note">Gratuit · Pas de spam · Accès anticipé garanti</p>
+    <p class="form-note" data-i18n="hero.formNote">Free · No spam · Early access guaranteed</p>
 
     <div class="platforms-strip">
-      <p>Compatible avec tous ces réseaux</p>
+      <p data-i18n="hero.networksLabel">Works with all these networks</p>
       <div class="platforms-logos">
 
         <!-- TikTok -->
@@ -283,7 +355,7 @@
 
         <!-- YouTube -->
         <div class="plat-pill">
-          <svg width="25" height="18" viewBox="0 0 24 17" xmlns="http://www.w3.org/2000/svg"><path fill="#FF0000" d="M23.5 2.5a3.016 3.016 0 0 0-2.12-2.136C19.505 0 12 0 12 0S4.495 0 2.622.364A3.017 3.017 0 0 0 .502 2.5C0 4.384 0 8.5 0 8.5s0 4.116.502 6C.75 15.49 1.87 16.5 2.62 16.636 4.495 17 12 17s7.505 0 9.377-.364A3.015 3.015 0 0 0 23.5 14.5C24 12.616 24 8.5 24 8.5s0-4.116-.5-6zM9.545 12.068V4.932L15.818 8.5l-6.273 3.568z"/></svg>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="25" height="18" alt="YouTube">
           <span>YouTube</span>
         </div>
 
@@ -296,7 +368,7 @@
         <!-- X / Twitter -->
         <div class="plat-pill">
           <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#000" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          <span>X</span>
+          <span>X (twitter)</span>
         </div>
 
         <!-- Facebook -->
@@ -307,7 +379,7 @@
 
         <!-- Threads -->
         <div class="plat-pill">
-          <svg width="20" height="22" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg"><path fill="#000" d="M141.537 88.988a66.667 66.667 0 0 0-2.518-1.143c-1.482-27.307-16.403-42.94-41.457-43.1h-.34c-14.986 0-27.449 6.396-35.12 18.036l13.779 9.452c5.73-8.695 14.724-10.548 21.348-10.548h.23c8.249.053 14.474 2.452 18.51 7.129 2.932 3.405 4.893 8.11 5.864 14.05-7.314-1.244-15.224-1.626-23.68-1.14-23.82 1.371-39.134 15.264-38.105 34.568.522 9.792 5.4 18.216 13.735 23.719 6.99 4.708 16.009 6.993 25.393 6.489 12.398-.672 22.125-5.408 28.915-14.072 5.093-6.547 8.317-15.01 9.764-25.625 5.856 3.538 10.195 8.203 12.578 13.818 4.423 10.394 4.676 27.484-9.136 41.296-12.054 12.054-26.545 17.276-48.432 17.434-24.137-.174-42.357-7.932-54.154-23.072C22.942 127.415 17.3 107.569 17.1 83.013c.2-24.556 5.842-44.401 16.76-59.007C45.657 9.376 63.877 1.618 88.014 1.443h.386c24.157.175 42.358 7.939 54.126 23.069 5.826 7.512 10.096 16.569 12.761 26.917l16.296-4.388c-3.24-12.838-8.716-24.01-16.383-33.358C139.904 6.903 117.085-2.292 88.436-2.5h-.436C59.45-2.292 36.63 6.903 20.955 23.68 6.613 39.082-.025 61.06 0 83.013c-.025 21.952 6.613 43.93 20.955 59.332 15.675 16.777 38.495 25.972 67.046 26.18h.435c25.65-.208 45.555-6.854 60.763-20.81 20.29-18.851 20.198-44.037 13.298-58.082-5.087-10.547-14.644-18.197-20.96-20.645z"/></svg>
+          <img src="https://images.seeklogo.com/logo-png/48/1/threads-logo-png_seeklogo-489791.png" width="20" height="20" alt="Threads">
           <span>Threads</span>
         </div>
 
@@ -323,6 +395,12 @@
           <span>Bluesky</span>
         </div>
 
+        <!-- Google Business -->
+        <div class="plat-pill">
+          <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+          <span>Google Business</span>
+        </div>
+
       </div>
     </div>
   </div>
@@ -332,26 +410,115 @@
 <section class="pain-section">
   <div class="container">
     <div class="reveal">
-      <span class="section-label">Le problème</span>
-      <h2 class="section-title">Publier partout, c'est<br>un cauchemar.</h2>
-      <p class="section-sub">Vous n'avez pas qu'un seul réseau. Et les outils existants vous font payer cette réalité — en temps, en argent, ou les deux.</p>
+      <span class="section-label" data-i18n="pain.label">The problem</span>
+      <h2 class="section-title" data-i18n-html="pain.title">Publishing everywhere<br>is a nightmare.</h2>
+      <p class="section-sub" data-i18n="pain.sub">You're not on just one network. And every existing tool makes you pay for that reality — in time, money, or both.</p>
     </div>
     <div class="pain-grid">
       <div class="pain-card reveal">
         <div class="pain-num">01</div>
-        <h3>Jongler entre 6 onglets</h3>
-        <p>Instagram ici, TikTok là, LinkedIn ailleurs. <strong>Sans outil centralisé</strong>, vous perdez des heures à copier-coller, reformater, adapter chaque post à chaque réseau.</p>
+        <h3 data-i18n="pain.p1title">Juggling 6 apps at once</h3>
+        <p data-i18n-html="pain.p1text">Instagram here, TikTok there, LinkedIn somewhere else. <strong>Without a central hub</strong>, you waste hours copy-pasting, reformatting, and adapting each post for every network.</p>
       </div>
       <div class="pain-card reveal">
         <div class="pain-num">02</div>
-        <h3>Facturé par canal</h3>
-        <p>Buffer facture <strong>6€ par réseau</strong>. Hootsuite dépasse les 99€/mois. Vous voulez juste publier partout — c'est pourtant simple.</p>
+        <h3 data-i18n="pain.p2title">Billed per channel</h3>
+        <p data-i18n-html="pain.p2text">Buffer charges <strong>$6 per channel</strong>. Hootsuite starts at $99/month. You just want to post everywhere — it shouldn't cost this much.</p>
       </div>
       <div class="pain-card reveal">
         <div class="pain-num">03</div>
-        <h3>Zéro automatisation réelle</h3>
-        <p>Vous créez du contenu à volume ? Vidéos générées, contenus IA ? Les schedulers existants <strong>ne sont pas faits pour ça</strong>. L'API coûte une fortune.</p>
+        <h3 data-i18n="pain.p3title">No real automation</h3>
+        <p data-i18n-html="pain.p3text">Publishing content at volume? AI-generated videos, bulk posts? Existing schedulers <strong>aren't built for that</strong>. No automation, no bulk tools, no way to scale.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section class="demo-section">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label" data-i18n="demo.label">How it works</span>
+      <h2 class="section-title" data-i18n="demo.title">From chaos to one click.</h2>
+      <p class="section-sub" style="margin:0 auto" data-i18n="demo.sub">Here's what publishing on 5 networks looks like — before and after Postera.</p>
+    </div>
+    <div class="demo-comparison reveal">
+
+      <!-- BEFORE -->
+      <div class="demo-panel bad">
+        <div class="demo-panel-header">
+          <span class="demo-panel-tag bad" data-i18n="demo.beforeTag">Without Postera</span>
+        </div>
+        <div class="workflow-step">
+          <div class="wf-icon">📱</div>
+          <div class="wf-content">
+            <div class="wf-label" data-i18n="demo.step1label">Instagram + Facebook + LinkedIn</div>
+            <div class="wf-tool" data-i18n-html="demo.step1tool">Buffer → <span class="wf-cost">$18/mo (3 channels)</span></div>
+          </div>
+        </div>
+        <div class="workflow-step">
+          <div class="wf-icon">🎵</div>
+          <div class="wf-content">
+            <div class="wf-label" data-i18n="demo.step2label">TikTok + YouTube</div>
+            <div class="wf-tool" data-i18n-html="demo.step2tool">Manual posting → <span class="wf-cost">2–3 hrs/week</span></div>
+          </div>
+        </div>
+        <div class="workflow-step">
+          <div class="wf-icon">✖️</div>
+          <div class="wf-content">
+            <div class="wf-label" data-i18n="demo.step3label">X (twitter)</div>
+            <div class="wf-tool" data-i18n-html="demo.step3tool">Skipped → <span class="wf-cost">Too expensive to add</span></div>
+          </div>
+        </div>
+        <div class="demo-total">
+          <div class="demo-total-label" data-i18n="demo.realityLabel">Reality</div>
+          <div class="demo-total-amount bad" data-i18n="demo.realityAmount">$18+/mo · hours wasted · 2 networks ignored</div>
+        </div>
+      </div>
+
+      <!-- VS -->
+      <div class="demo-vs">
+        <div class="demo-vs-line"></div>
+        <div class="demo-vs-badge">vs</div>
+        <div class="demo-vs-line"></div>
+      </div>
+
+      <!-- AFTER -->
+      <div class="demo-panel good">
+        <div class="demo-panel-header">
+          <span class="demo-panel-tag good" data-i18n="demo.afterTag">With Postera</span>
+        </div>
+        <div class="mock-ui">
+          <div class="mock-topbar">
+            <div class="mock-dot"></div>
+            <div class="mock-topbar-text" data-i18n="demo.newPost">New post</div>
+            <div class="mock-publish-btn" data-i18n="demo.publishBtn">Publish to all →</div>
+          </div>
+          <div class="mock-content-preview">
+            <div class="mock-content-line long"></div>
+            <div class="mock-content-line medium"></div>
+            <div class="mock-content-line short"></div>
+          </div>
+          <div class="mock-networks">
+            <div class="mock-net-pill tiktok">TikTok</div>
+            <div class="mock-net-pill insta">Instagram</div>
+            <div class="mock-net-pill x">X</div>
+            <div class="mock-net-pill youtube">YouTube</div>
+            <div class="mock-net-pill linkedin">LinkedIn</div>
+            <div class="mock-net-pill facebook">Facebook</div>
+            <div class="mock-net-pill more">+3 more</div>
+          </div>
+          <div class="mock-status-row">
+            <span class="mock-status-dot"></span>
+            <span data-i18n="demo.allNetworks">All 9 networks · Ready to publish</span>
+          </div>
+        </div>
+        <div class="demo-total">
+          <div class="demo-total-label" data-i18n="demo.totalLabel">Total cost</div>
+          <div class="demo-total-amount good" data-i18n="demo.totalAmount">9€/mo · all networks · X included</div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -362,30 +529,37 @@
     <div class="solution-grid">
       <div>
         <div class="reveal">
-          <span class="section-label">La solution</span>
-          <h2 class="section-title">Un outil.<br>Tous les réseaux.<br>Un prix fixe.</h2>
-          <p class="section-sub" style="margin-bottom:40px">Postera centralise toute votre publication en un seul endroit, sans vous faire payer par canal.</p>
+          <span class="section-label" data-i18n="solution.label">Why Postera</span>
+          <h2 class="section-title" data-i18n-html="solution.title">No limits.<br>No per-channel fees.<br>No excuses.</h2>
+          <p class="section-sub" style="margin-bottom:40px" data-i18n="solution.sub">Postera centralizes all your publishing in one place — without charging you per channel.</p>
         </div>
         <ul class="feature-list">
           <li class="reveal">
             <div class="feature-icon">∞</div>
             <div class="feature-text">
-              <h4>Canaux illimités inclus</h4>
-              <p>TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — tous inclus, même sur le plan à 9€.</p>
+              <h4 data-i18n="solution.f1title">Unlimited channels, always</h4>
+              <p data-i18n="solution.f1text">TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — all included, even on the 9€ plan.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="feature-icon">𝕏</div>
+            <div class="feature-text">
+              <h4 data-i18n="solution.f2title">X / Twitter included from day one</h4>
+              <p data-i18n="solution.f2text">Most tools skip X or charge extra for it. We include it in every plan — no surcharge, no separate subscription.</p>
             </div>
           </li>
           <li class="reveal">
             <div class="feature-icon">💸</div>
             <div class="feature-text">
-              <h4>Pricing au volume, pas au canal</h4>
-              <p>9€/mois pour 100 posts. 29€/mois pour 1000 posts. Vous payez ce que vous publiez, pas ce que vous connectez.</p>
+              <h4 data-i18n="solution.f3title">Pay per post, not per channel</h4>
+              <p data-i18n="solution.f3text">9€/month for 100 posts. 29€/month for 1,000 posts. Pay for what you publish, not for what you connect.</p>
             </div>
           </li>
           <li class="reveal">
             <div class="feature-icon">⚡</div>
             <div class="feature-text">
-              <h4>API pour l'automatisation</h4>
-              <p>Connectez votre pipeline IA, Remotion, scripts — et publiez sans intervention manuelle sur tous vos réseaux.</p>
+              <h4 data-i18n="solution.f4title">Built for automation</h4>
+              <p data-i18n="solution.f4text">Connect your AI pipeline, Remotion, scripts — and publish without manual intervention across all your networks.</p>
             </div>
           </li>
         </ul>
@@ -393,24 +567,24 @@
       <div class="vs-card reveal">
         <div class="vs-grid">
           <div>
-            <span class="vs-col-label bad">Avant Postera</span>
-            <div class="vs-row bad">6 onglets ouverts</div>
-            <div class="vs-row bad">42€/mois × 7 canaux</div>
-            <div class="vs-row bad">Comptes déconnectés</div>
-            <div class="vs-row bad">API hors de prix</div>
-            <div class="vs-row bad">Reformater chaque post</div>
+            <span class="vs-col-label bad" data-i18n="solution.vsBefore">Before Postera</span>
+            <div class="vs-row bad" data-i18n="solution.vsB1">6 open tabs</div>
+            <div class="vs-row bad" data-i18n="solution.vsB2">$42/mo × 7 channels</div>
+            <div class="vs-row bad" data-i18n="solution.vsB3">X skipped or extra</div>
+            <div class="vs-row bad" data-i18n="solution.vsB4">No bulk scheduling</div>
+            <div class="vs-row bad" data-i18n="solution.vsB5">Reformat every post</div>
           </div>
           <div>
-            <span class="vs-col-label good">Avec Postera</span>
-            <div class="vs-row good">1 tableau de bord</div>
-            <div class="vs-row good">9€/mois fixe</div>
-            <div class="vs-row good">Stable & fiable</div>
-            <div class="vs-row good">API incluse</div>
-            <div class="vs-row good">Publication en 1 clic</div>
+            <span class="vs-col-label good" data-i18n="solution.vsAfter">With Postera</span>
+            <div class="vs-row good" data-i18n="solution.vsG1">1 dashboard</div>
+            <div class="vs-row good" data-i18n="solution.vsG2">9€/mo flat</div>
+            <div class="vs-row good" data-i18n="solution.vsG3">X included</div>
+            <div class="vs-row good" data-i18n="solution.vsG4">Bulk scheduling included</div>
+            <div class="vs-row good" data-i18n="solution.vsG5">Publish in 1 click</div>
           </div>
         </div>
         <div class="vs-highlight">
-          <p class="vs-saving">Économisez <strong>33€/mois</strong> vs Buffer dès 7 canaux</p>
+          <p class="vs-saving" data-i18n-html="solution.vsSaving">Save <strong>$33+/mo</strong> vs Buffer with 7+ channels</p>
         </div>
       </div>
     </div>
@@ -421,85 +595,51 @@
 <section class="comparison-section" id="compare">
   <div class="container">
     <div class="reveal" style="text-align:center">
-      <span class="section-label">Comparatif</span>
-      <h2 class="section-title">Postera vs les autres</h2>
-      <p class="section-sub" style="margin:0 auto 0">Prix calculés pour <strong>3 canaux connectés</strong>.</p>
+      <span class="section-label" data-i18n="compare.label">Comparison</span>
+      <h2 class="section-title" data-i18n="compare.title">Postera vs the rest</h2>
+      <p class="section-sub" style="margin:0 auto 0" data-i18n-html="compare.sub">Prices calculated for <strong>4 connected channels</strong>.</p>
     </div>
     <div class="comp-table-wrap reveal">
       <table class="comp-table">
         <thead>
           <tr>
-            <th>Critère</th>
+            <th></th>
             <th class="postera-col">
               <div class="tool-logo">
                 <span style="font-weight:800;font-size:1.05rem;letter-spacing:-0.04em">Post<span style="opacity:0.65">era</span></span>
               </div>
             </th>
-            <th>
-              <div class="tool-logo">
-                <!-- Buffer logo (simplified text + color) -->
-                <svg width="70" height="20" viewBox="0 0 70 20" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="70" height="20" rx="3" fill="white"/>
-                  <circle cx="10" cy="10" r="8" fill="#168EEA"/>
-                  <path d="M7 7.5l3 1.5-3 1.5V7.5zM7 10l3 1.5V13L7 11.5V10z" fill="white"/>
-                  <text x="22" y="14" font-family="sans-serif" font-weight="700" font-size="11" fill="#2d2d2d">Buffer</text>
-                </svg>
-              </div>
-            </th>
-            <th>
-              <div class="tool-logo">
-                <svg width="80" height="20" viewBox="0 0 80 20" xmlns="http://www.w3.org/2000/svg">
-                  <text x="0" y="14" font-family="sans-serif" font-weight="800" font-size="11" fill="#FF7A40">Hootsuite</text>
-                </svg>
-              </div>
-            </th>
-            <th>
-              <div class="tool-logo">
-                <svg width="85" height="20" viewBox="0 0 85 20" xmlns="http://www.w3.org/2000/svg">
-                  <text x="0" y="14" font-family="sans-serif" font-weight="700" font-size="10.5" fill="#E2231A">Zoho Social</text>
-                </svg>
-              </div>
-            </th>
-            <th>
-              <div class="tool-logo">
-                <svg width="80" height="20" viewBox="0 0 80 20" xmlns="http://www.w3.org/2000/svg">
-                  <text x="0" y="14" font-family="sans-serif" font-weight="700" font-size="10.5" fill="#59CB59">Sprout Social</text>
-                </svg>
-              </div>
-            </th>
-            <th>
-              <div class="tool-logo">
-                <svg width="40" height="20" viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
-                  <text x="0" y="14" font-family="sans-serif" font-weight="700" font-size="11" fill="#FF2D55">Later</text>
-                </svg>
-              </div>
-            </th>
+            <th><strong>Buffer</strong></th>
+            <th><strong>Hootsuite</strong></th>
+            <th><strong>Zoho Social</strong></th>
+            <th><strong>Sprout Social</strong></th>
+            <th><strong>Later</strong></th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Prix pour 3 canaux</td>
-            <td class="postera-col"><span class="comp-price ok">9€/mois</span><span class="comp-note">fixe, canaux illimités</span></td>
-            <td><span class="comp-price expensive">18€/mois</span><span class="comp-note">6€ × 3 canaux</span></td>
-            <td><span class="comp-price expensive">99€/mois</span><span class="comp-note">plan min, quelle que soit la taille</span></td>
-            <td><span class="comp-price mid">15€/mois</span><span class="comp-note">plan Standard</span></td>
-            <td><span class="comp-price expensive">249$/mois</span><span class="comp-note">plan min</span></td>
-            <td><span class="comp-price mid">25$/mois</span><span class="comp-note">1 social set uniquement</span></td>
+            <td data-i18n="compare.rowPrice">Price for 4 channels</td>
+            <td class="postera-col"><span class="comp-price ok">9€/mo</span><span class="comp-note" data-i18n="compare.flatUnlimited">flat, unlimited channels</span></td>
+            <td><span class="comp-price expensive">$24/mo</span><span class="comp-note">$6 × 4 channels</span></td>
+            <td><span class="comp-price expensive">$99/mo</span><span class="comp-note" data-i18n="compare.minPlan">min plan, regardless of size</span></td>
+            <td><span class="comp-price mid">$15/mo</span><span class="comp-note" data-i18n="compare.standardPlan">Standard plan</span></td>
+            <td><span class="comp-price expensive">$249/mo</span><span class="comp-note" data-i18n="compare.minPlanShort">min plan</span></td>
+            <td><span class="comp-price mid">$25/mo</span><span class="comp-note" data-i18n="compare.oneSocialSet">1 social set only</span></td>
           </tr>
           <tr>
-            <td>Canaux illimités</td>
+            <td data-i18n="compare.rowUnlimited">Unlimited channels</td>
             <td class="postera-col"><span class="check">✓</span></td>
             <td><span class="cross">✕</span></td>
-            <td><span class="partial">Limité</span></td>
-            <td><span class="partial">7 canaux</span></td>
-            <td><span class="partial">5 profils</span></td>
+            <td><span class="partial">Limited</span></td>
+            <td><span class="partial">7 channels</span></td>
+            <td><span class="partial">5 profiles</span></td>
             <td><span class="cross">✕</span></td>
           </tr>
           <tr>
             <td>
               <span style="display:flex;align-items:center;gap:7px">
                 <svg width="14" height="14" viewBox="0 0 24 24"><path fill="#000" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                X inclus
+                <span data-i18n="compare.rowX">X included</span>
               </span>
             </td>
             <td class="postera-col"><span class="check">✓</span></td>
@@ -510,7 +650,7 @@
             <td><span class="cross">✕</span></td>
           </tr>
           <tr>
-            <td>TikTok inclus</td>
+            <td data-i18n="compare.rowTiktok">TikTok included</td>
             <td class="postera-col"><span class="check">✓</span></td>
             <td><span class="check">✓</span></td>
             <td><span class="check">✓</span></td>
@@ -519,16 +659,16 @@
             <td><span class="check">✓</span></td>
           </tr>
           <tr>
-            <td>API disponible</td>
+            <td data-i18n="compare.rowBulk">Bulk scheduling</td>
             <td class="postera-col"><span class="check">✓</span></td>
-            <td><span class="partial">Payant</span></td>
-            <td><span class="partial">Enterprise</span></td>
-            <td><span class="partial">Payant</span></td>
-            <td><span class="partial">Enterprise</span></td>
+            <td><span class="partial">Limited</span></td>
+            <td><span class="partial">Enterprise only</span></td>
+            <td><span class="partial">Limited</span></td>
+            <td><span class="partial">Enterprise only</span></td>
             <td><span class="cross">✕</span></td>
           </tr>
           <tr>
-            <td>Pricing au volume</td>
+            <td data-i18n="compare.rowVolume">Volume-based pricing</td>
             <td class="postera-col"><span class="check">✓</span></td>
             <td><span class="cross">✕</span></td>
             <td><span class="cross">✕</span></td>
@@ -537,7 +677,7 @@
             <td><span class="cross">✕</span></td>
           </tr>
           <tr>
-            <td>Plan agence / Custom</td>
+            <td data-i18n="compare.rowAgency">Agency / Custom plan</td>
             <td class="postera-col"><span class="check">✓</span></td>
             <td><span class="check">✓</span></td>
             <td><span class="check">✓</span></td>
@@ -555,65 +695,67 @@
 <section class="pricing-section" id="pricing">
   <div class="container">
     <div class="reveal">
-      <span class="section-label">Pricing</span>
-      <h2 class="section-title">Clair. Direct. Sans surprise.</h2>
-      <p class="section-sub" style="margin:0 auto">Trois plans. Pas de frais cachés. Canaux illimités sur tous les plans.</p>
+      <span class="section-label" data-i18n="pricing.label">Pricing</span>
+      <h2 class="section-title" data-i18n="pricing.title">Clear. Simple. No surprises.</h2>
+      <p class="section-sub" style="margin:0 auto" data-i18n="pricing.sub">Three plans. No hidden fees. Unlimited channels on every plan.</p>
     </div>
     <div class="pricing-grid">
 
       <!-- STARTER -->
       <div class="pricing-card reveal">
-        <p class="plan-name">Starter</p>
-        <div class="plan-price"><span class="amount">9</span><span class="currency">€</span><span class="per">/mois</span></div>
-        <p class="plan-volume">100 posts · canaux illimités</p>
+        <p class="plan-name" data-i18n="pricing.starterName">Starter</p>
+        <div class="plan-price"><span class="amount">9</span><span class="currency">€</span><span class="per" data-i18n="pricing.perMonth">/mo</span></div>
+        <p class="plan-volume" data-i18n="pricing.starterVolume">100 posts · unlimited channels</p>
         <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li>Canaux illimités</li>
-          <li>X / Twitter inclus (50 posts/mois)</li>
-          <li>TikTok, Instagram, YouTube…</li>
-          <li>Scheduling & publication auto</li>
-          <li>Analytics essentiels</li>
-          <li>Support email</li>
+          <li data-i18n="pricing.starterF1">Unlimited channels</li>
+          <li><span style="display:inline-flex;align-items:center;gap:4px"><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span data-i18n="pricing.starterF2"> (Twitter) included · 50 posts/mo</span></span></li>
+          <li data-i18n="pricing.starterF3">TikTok, Instagram, YouTube…</li>
+          <li data-i18n="pricing.starterF4">Scheduling & auto-publishing</li>
+          <li data-i18n="pricing.starterF5">Essential analytics</li>
+          <li data-i18n="pricing.starterF6">Email support</li>
         </ul>
-        <button class="btn-plan outline" onclick="scrollToSurvey()">Rejoindre la waitlist</button>
-        <p class="x-note"><strong>✓ X inclus</strong> · jusqu'à 50 posts/mois sur X</p>
+        <button class="btn-plan outline" onclick="scrollToSurvey()" data-i18n="pricing.starterCta">Join the waitlist</button>
+        <p class="x-note" data-i18n="pricing.starterNote"><strong>✓ X included</strong> · up to 50 posts/mo on X</p>
       </div>
 
       <!-- PRO -->
       <div class="pricing-card featured reveal">
-        <div class="featured-tag">Populaire</div>
-        <p class="plan-name">Pro</p>
-        <div class="plan-price"><span class="amount">29</span><span class="currency">€</span><span class="per">/mois</span></div>
-        <p class="plan-volume">1 000 posts · canaux illimités</p>
+        <div class="featured-tag" data-i18n="pricing.mostPopular">Most popular</div>
+        <p class="plan-name" data-i18n="pricing.proName">Pro</p>
+        <div class="plan-price-struck">29€/mo</div>
+        <div class="plan-price"><span class="amount">9</span><span class="currency">€</span><span class="per" data-i18n="pricing.perMonth">/mo</span></div>
+        <p class="early-bird-note" data-i18n="pricing.earlyBird">Early Bird — first 100 spots only</p>
+        <p class="plan-volume" style="margin-top:8px" data-i18n="pricing.proVolume">1,000 posts · unlimited channels</p>
         <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li>Tout du plan Starter</li>
-          <li>X / Twitter jusqu'à 200 posts/mois</li>
-          <li>API complète incluse</li>
-          <li>Webhooks & intégrations</li>
-          <li>Analytics avancés</li>
-          <li>Support prioritaire</li>
+          <li data-i18n="pricing.proF1">Everything in Starter</li>
+          <li><span style="display:inline-flex;align-items:center;gap:4px"><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span data-i18n="pricing.proF2"> (Twitter) up to 200 posts/mo</span></span></li>
+          <li data-i18n="pricing.proF3">Bulk scheduling included</li>
+          <li data-i18n="pricing.proF4">Webhooks & integrations</li>
+          <li data-i18n="pricing.proF5">Advanced analytics</li>
+          <li data-i18n="pricing.proF6">Priority support</li>
         </ul>
-        <button class="btn-plan filled" onclick="scrollToSurvey()">Rejoindre la waitlist</button>
-        <p class="x-note" style="color:rgba(255,255,255,0.4)"><strong style="color:#4ade80">✓ X inclus</strong> · jusqu'à 200 posts/mois sur X</p>
+        <button class="btn-plan filled" onclick="scrollToSurvey()" data-i18n="pricing.proCta">Join the waitlist</button>
+        <p class="x-note" style="color:rgba(255,255,255,0.4)" data-i18n="pricing.proNote"><strong style="color:#4ade80">✓ X included</strong> · up to 200 posts/mo on X</p>
       </div>
 
       <!-- CUSTOM -->
       <div class="pricing-card custom-plan reveal">
-        <p class="plan-name">Custom</p>
-        <div class="plan-custom-price">Sur mesure</div>
-        <p class="plan-volume">Posts illimités · multi-comptes</p>
+        <p class="plan-name" data-i18n="pricing.customName">Custom</p>
+        <div class="plan-custom-price" data-i18n="pricing.customName">Custom</div>
+        <p class="plan-volume" data-i18n="pricing.customVolume">Unlimited posts · multi-account</p>
         <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li>Tout du plan Pro</li>
-          <li>Volume de posts négocié</li>
-          <li>Gestion multi-comptes / agence</li>
-          <li>White-label disponible</li>
-          <li>SLA & support dédié</li>
-          <li>Onboarding personnalisé</li>
+          <li data-i18n="pricing.customF1">Everything in Pro</li>
+          <li data-i18n="pricing.customF2">Negotiated post volume</li>
+          <li data-i18n="pricing.customF3">Multi-account / agency management</li>
+          <li data-i18n="pricing.customF4">White-label available</li>
+          <li data-i18n="pricing.customF5">SLA & dedicated support</li>
+          <li data-i18n="pricing.customF6">Personalized onboarding</li>
         </ul>
-        <button class="btn-plan custom" onclick="window.location.href='mailto:hello@postera.io?subject=Plan Custom'">Nous contacter</button>
-        <p class="x-note">X inclus · volume X sur devis</p>
+        <button class="btn-plan custom" onclick="window.location.href='mailto:hello@postera.io?subject=Custom Plan'" data-i18n="pricing.customCta">Contact us</button>
+        <p class="x-note" data-i18n="pricing.customNote">X included · X volume on request</p>
       </div>
 
     </div>
@@ -625,9 +767,9 @@
   <div class="container">
     <div class="survey-wrapper">
       <div class="reveal">
-        <span class="section-label">3 questions</span>
-        <h2 class="section-title">Aidez-nous à construire l'outil parfait.</h2>
-        <p class="section-sub" style="margin:0 auto">2 minutes pour réserver votre accès anticipé.</p>
+        <span class="section-label" data-i18n="survey.label">3 questions</span>
+        <h2 class="section-title" data-i18n="survey.title">Help us build the perfect tool.</h2>
+        <p class="section-sub" style="margin:0 auto" data-i18n="survey.sub">2 minutes to reserve your early access.</p>
       </div>
       <div class="survey-card reveal">
         <div class="survey-progress">
@@ -637,56 +779,52 @@
           <div class="prog-bar" id="pb3"></div>
         </div>
         <div class="survey-step active" id="step0">
-          <p class="survey-q">Utilisez-vous déjà un scheduler ?</p>
-          <p class="survey-q-en">Do you already use a social media scheduler?</p>
+          <p class="survey-q" data-i18n="survey.q1">Do you already use a social media scheduler?</p>
           <div class="survey-options">
-            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span>Oui, Buffer</button>
-            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span>Oui, un autre outil</button>
-            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span>Non, je poste manuellement</button>
-            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span>Non, j'automatise avec du code</button>
+            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span><span data-i18n="survey.q1o1">Yes, Buffer</span></button>
+            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span><span data-i18n="survey.q1o2">Yes, another tool</span></button>
+            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span><span data-i18n="survey.q1o3">No, I post manually</span></button>
+            <button class="survey-option" onclick="pick(this,0)"><span class="opt-radio"></span><span data-i18n="survey.q1o4">No, I automate with code</span></button>
           </div>
-          <div class="survey-nav"><button class="btn-next" onclick="go(1)">Suivant →</button></div>
+          <div class="survey-nav"><button class="btn-next" onclick="go(1)" data-i18n="survey.btnNext">Next →</button></div>
         </div>
         <div class="survey-step" id="step1">
-          <p class="survey-q">Sur combien de réseaux publiez-vous ?</p>
-          <p class="survey-q-en">How many social networks do you post to?</p>
+          <p class="survey-q" data-i18n="survey.q2">How many networks do you post to?</p>
           <div class="survey-options">
-            <button class="survey-option" onclick="pick(this,1)"><span class="opt-radio"></span>1 à 2 réseaux</button>
-            <button class="survey-option" onclick="pick(this,1)"><span class="opt-radio"></span>3 à 5 réseaux</button>
-            <button class="survey-option" onclick="pick(this,1)"><span class="opt-radio"></span>6 réseaux et plus</button>
+            <button class="survey-option" onclick="pick(this,1)"><span class="opt-radio"></span><span data-i18n="survey.q2o1">1 to 2 networks</span></button>
+            <button class="survey-option" onclick="pick(this,1)"><span class="opt-radio"></span><span data-i18n="survey.q2o2">3 to 5 networks</span></button>
+            <button class="survey-option" onclick="pick(this,1)"><span class="opt-radio"></span><span data-i18n="survey.q2o3">6+ networks</span></button>
           </div>
           <div class="survey-nav">
-            <button class="btn-back" onclick="go(0)">← Retour</button>
-            <button class="btn-next" onclick="go(2)">Suivant →</button>
+            <button class="btn-back" onclick="go(0)" data-i18n="survey.btnBack">← Back</button>
+            <button class="btn-next" onclick="go(2)" data-i18n="survey.btnNext">Next →</button>
           </div>
         </div>
         <div class="survey-step" id="step2">
-          <p class="survey-q">À 9€/mois canaux illimités, vous passeriez à Postera ?</p>
-          <p class="survey-q-en">At 9€/month with unlimited channels, would you switch?</p>
+          <p class="survey-q" data-i18n="survey.q3">At 9€/month with unlimited channels, would you switch to Postera?</p>
           <div class="survey-options">
-            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span>Oui, immédiatement</button>
-            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span>Probablement</button>
-            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span>J'ai besoin d'en savoir plus</button>
-            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span>Non</button>
+            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span><span data-i18n="survey.q3o1">Yes, immediately</span></button>
+            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span><span data-i18n="survey.q3o2">Probably</span></button>
+            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span><span data-i18n="survey.q3o3">I need to know more</span></button>
+            <button class="survey-option" onclick="pick(this,2)"><span class="opt-radio"></span><span data-i18n="survey.q3o4">No</span></button>
           </div>
           <div class="survey-nav">
-            <button class="btn-back" onclick="go(1)">← Retour</button>
-            <button class="btn-next" onclick="go(3)">Suivant →</button>
+            <button class="btn-back" onclick="go(1)" data-i18n="survey.btnBack">← Back</button>
+            <button class="btn-next" onclick="go(3)" data-i18n="survey.btnNext">Next →</button>
           </div>
         </div>
         <div class="survey-step" id="step3">
-          <p class="survey-q">Votre email pour l'accès anticipé</p>
-          <p class="survey-q-en">Your email for early access</p>
-          <input type="email" class="final-input" id="finalEmail" placeholder="votre@email.com">
+          <p class="survey-q" data-i18n="survey.q4">Your email for early access</p>
+          <input type="email" class="final-input" id="finalEmail" data-i18n-placeholder="survey.emailPlaceholder" placeholder="your@email.com">
           <div class="survey-nav">
-            <button class="btn-back" onclick="go(2)">← Retour</button>
-            <button class="btn-next" onclick="submit()">Réserver mon accès ✓</button>
+            <button class="btn-back" onclick="go(2)" data-i18n="survey.btnBack">← Back</button>
+            <button class="btn-next" onclick="submitWaitlist()" data-i18n="survey.btnSubmit">Reserve my spot ✓</button>
           </div>
         </div>
         <div class="survey-success" id="success">
           <span class="success-emoji">🎉</span>
-          <h3 class="success-title">Vous êtes sur la liste !</h3>
-          <p class="success-sub">On vous contacte dès que Postera est prêt.<br><em style="font-size:0.82rem;color:rgba(136,136,128,0.6)">We'll reach out as soon as Postera launches.</em></p>
+          <h3 class="success-title" data-i18n="survey.successTitle">You're on the list!</h3>
+          <p class="success-sub" data-i18n="survey.successSub">We'll reach out as soon as Postera is ready.</p>
         </div>
       </div>
     </div>
@@ -697,29 +835,25 @@
 <section>
   <div class="container" style="text-align:center">
     <div class="reveal">
-      <span class="section-label">FAQ</span>
-      <h2 class="section-title">Questions fréquentes</h2>
+      <span class="section-label" data-i18n="faq.label">FAQ</span>
+      <h2 class="section-title" data-i18n="faq.title">Common questions</h2>
     </div>
     <div class="faq-list">
       <div class="faq-item reveal">
-        <button class="faq-q" onclick="faq(this)">X / Twitter est vraiment inclus dès 9€ ? <span class="faq-arrow">+</span></button>
-        <div class="faq-a">Oui, X est inclus dès le plan Starter à 9€/mois. Vous pouvez publier jusqu'à 50 posts/mois sur X (limite liée à l'API X gratuite, largement suffisant pour 3 posts/semaine). Le plan Pro monte à 200 posts/mois sur X.</div>
+        <button class="faq-q" onclick="faq(this)"><span data-i18n="faq.q1">Is X / Twitter really included from 9€?</span> <span class="faq-arrow">+</span></button>
+        <div class="faq-a" data-i18n="faq.a1">Yes, X is included from the Starter plan at 9€/month. You can publish up to 50 posts/month on X — plenty for 3 posts/week. The Pro plan goes up to 200 posts/month on X.</div>
       </div>
       <div class="faq-item reveal">
-        <button class="faq-q" onclick="faq(this)">Pourquoi "canaux illimités" mais une limite de posts ? <span class="faq-arrow">+</span></button>
-        <div class="faq-a">Connecter un canal ne coûte rien — c'est l'acte de publier qui consomme des ressources API. On facture ce qu'on utilise vraiment, pas ce qu'on connecte. C'est plus honnête que de vous facturer par réseau comme Buffer.</div>
+        <button class="faq-q" onclick="faq(this)"><span data-i18n="faq.q2">Why "unlimited channels" but a post limit?</span> <span class="faq-arrow">+</span></button>
+        <div class="faq-a" data-i18n="faq.a2">Connecting a channel costs nothing — we charge for what you actually publish, not what you connect. That's fairer than charging per channel like Buffer.</div>
       </div>
       <div class="faq-item reveal">
-        <button class="faq-q" onclick="faq(this)">L'API est-elle incluse dans tous les plans ? <span class="faq-arrow">+</span></button>
-        <div class="faq-a">L'API complète avec webhooks est incluse dans le plan Pro (29€/mois). Connectez votre pipeline de création de contenu — IA, Remotion, scripts — et publiez directement sans intervention manuelle.</div>
+        <button class="faq-q" onclick="faq(this)"><span data-i18n="faq.q3">What exactly is the Custom plan?</span> <span class="faq-arrow">+</span></button>
+        <div class="faq-a" data-i18n="faq.a3">The Custom plan is designed for agencies, high-volume creators, or teams. Negotiated post volume, multi-account management, white-label possible, SLA and dedicated support. Reach us at hello@postera.io.</div>
       </div>
       <div class="faq-item reveal">
-        <button class="faq-q" onclick="faq(this)">C'est quoi le plan Custom exactement ? <span class="faq-arrow">+</span></button>
-        <div class="faq-a">Le plan Custom est conçu pour les agences, les créateurs à fort volume ou les équipes. Volume de posts négocié, gestion multi-comptes, white-label possible, SLA et support dédié. Contactez-nous à hello@postera.io.</div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="faq-q" onclick="faq(this)">C'est quoi l'early access ? <span class="faq-arrow">+</span></button>
-        <div class="faq-a">Les premiers inscrits accèdent à Postera avant tout le monde, à un tarif réduit permanent. On construit le produit avec eux — vos retours shapent directement les fonctionnalités prioritaires.</div>
+        <button class="faq-q" onclick="faq(this)"><span data-i18n="faq.q4">What is early access?</span> <span class="faq-arrow">+</span></button>
+        <div class="faq-a" data-i18n="faq.a4">Early access members get into Postera before anyone else, at a permanently reduced rate. We build the product with them — your feedback directly shapes which features we prioritize.</div>
       </div>
     </div>
   </div>
@@ -727,10 +861,44 @@
 
 <footer>
   <div class="footer-logo">Post<span>era</span></div>
-  <p>Le scheduler sans limite de canaux · © 2025 Postera · <a href="mailto:hello@postera.io" style="color:var(--muted);text-decoration:none">hello@postera.io</a></p>
+  <p>&copy; <script>document.write(new Date().getFullYear())</script> Postera · <a href="mailto:hello@postera.io" style="color:var(--muted);text-decoration:none">contact@postera.social</a></p>
 </footer>
 
 <script>
+  // Platform cycling in hero title
+  const platforms = [
+    { name: 'TikTok',    icon: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.78a4.85 4.85 0 0 1-1.01-.09z" fill="#000"/></svg>` },
+    { name: 'Instagram', icon: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ig2" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f09433"/><stop offset="25%" stop-color="#e6683c"/><stop offset="50%" stop-color="#dc2743"/><stop offset="75%" stop-color="#cc2366"/><stop offset="100%" stop-color="#bc1888"/></linearGradient></defs><path fill="url(#ig2)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>` },
+    { name: 'YouTube',   icon: `<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube">` },
+    { name: 'LinkedIn',  icon: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>` },
+    { name: 'X (twitter)',         icon: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#000" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>` },
+    { name: 'Facebook',  icon: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>` },
+    { name: 'Threads',   icon: `<img src="https://images.seeklogo.com/logo-png/48/1/threads-logo-png_seeklogo-489791.png" alt="Threads">` },
+    { name: 'Pinterest', icon: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#E60023" d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>` },
+    { name: 'Bluesky',   icon: `<svg viewBox="0 0 360 320" xmlns="http://www.w3.org/2000/svg"><path fill="#0085FF" d="M180 141.964C163.699 110.262 119.308 51.216 78.327 31.26 55.7 20.145 32.5 17.083 21.739 26.289 9.231 36.915 6.558 57.965 6.347 75.062 6.137 92.159 7.796 147.775 21.011 162.44c28.804 31.805 99.546 19.876 159.3 18.123zM180 141.964C196.301 110.262 240.692 51.216 281.673 31.26 304.3 20.145 327.5 17.083 338.261 26.289c12.508 10.626 15.181 31.676 15.392 48.773.21 17.097-1.449 72.713-14.664 87.378-28.804 31.805-99.546 19.876-159.3 18.123z"/><path fill="#0085FF" d="M180 141.964s60.9 3.2 80.7 57.7c8.9 24.8 11.9 67.2 3 89.2-8.4 20.8-31.7 26.4-53.5 17.8-21.9-8.6-30.2-31.6-30.2-31.6s-8.3 23-30.2 31.6c-21.8 8.6-45.1 3-53.5-17.8-8.9-22-5.9-64.4 3-89.2 19.8-54.5 80.7-57.7 80.7-57.7z"/></svg>` },
+    { name: 'Google Business', icon: `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>` },
+  ];
+  let pIdx = 0;
+  const cyclingEl = document.getElementById('platform-cycling');
+  const iconEl    = document.getElementById('platform-icon');
+  const nameEl    = document.getElementById('platform-cycle');
+  // Init first platform
+  iconEl.innerHTML = platforms[0].icon;
+  setInterval(() => {
+    cyclingEl.style.opacity = '0';
+    cyclingEl.style.transform = 'translateY(-10px)';
+    setTimeout(() => {
+      pIdx = (pIdx + 1) % platforms.length;
+      iconEl.innerHTML = platforms[pIdx].icon;
+      nameEl.textContent = platforms[pIdx].name;
+      cyclingEl.style.transform = 'translateY(10px)';
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        cyclingEl.style.opacity = '1';
+        cyclingEl.style.transform = 'translateY(0)';
+      }));
+    }, 300);
+  }, 2200);
+
   const answers = ['','',''];
   let cur = 0;
   function pick(el, idx) {
@@ -759,7 +927,7 @@
   const SUPABASE_URL = 'https://ofjkozqmqydtuxpqtmvl.supabase.co';
   const SUPABASE_ANON_KEY = 'sb_publishable_tx7EAoahhH72C1xk-zZAUw_PmCCxEFP';
 
-  async function submit() {
+  async function submitWaitlist() {
     const email = document.getElementById('finalEmail').value;
     if (!email || !email.includes('@')) {
       const inp = document.getElementById('finalEmail');
@@ -815,6 +983,121 @@
     });
   }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  // ── I18N ──────────────────────────────────────────────────────────────────
+  const translations = {
+  en: {
+    nav: { pricing: "Pricing", compare: "Compare", joinBeta: "Join the beta →" },
+    hero: { badge: "Open Beta", h1pre: "Post once, on", sub: 'One tool, 10+ platforms — <strong>unlimited channels, no hidden fees.</strong> While others bill you per network, Postera gives you a single flat price, X included.', emailPlaceholder: "your@email.com", cta: "Join the waitlist →", formNote: "Free · No spam · Early access guaranteed", networksLabel: "Works with all these networks" },
+    pain: { label: "The problem", title: "Publishing everywhere<br>is a nightmare.", sub: "You're not on just one network. And every existing tool makes you pay for that reality — in time, money, or both.", p1title: "Juggling 6 apps at once", p1text: 'Instagram here, TikTok there, LinkedIn somewhere else. <strong>Without a central hub</strong>, you waste hours copy-pasting, reformatting, and adapting each post for every network.', p2title: "Billed per channel", p2text: 'Buffer charges <strong>$6 per channel</strong>. Hootsuite starts at $99/month. You just want to post everywhere — it shouldn\'t cost this much.', p3title: "No real automation", p3text: 'Publishing content at volume? AI-generated videos, bulk posts? Existing schedulers <strong>aren\'t built for that</strong>. No automation, no bulk tools, no way to scale.' },
+    demo: { label: "How it works", title: "From chaos to one click.", sub: "Here's what publishing on 5 networks looks like — before and after Postera.", beforeTag: "Without Postera", step1label: "Instagram + Facebook + LinkedIn", step1tool: 'Buffer → <span class="wf-cost">$18/mo (3 channels)</span>', step2label: "TikTok + YouTube", step2tool: 'Manual posting → <span class="wf-cost">2–3 hrs/week</span>', step3label: "X (twitter)", step3tool: 'Skipped → <span class="wf-cost">Too expensive to add</span>', realityLabel: "Reality", realityAmount: "$18+/mo · hours wasted · 2 networks ignored", afterTag: "With Postera", newPost: "New post", publishBtn: "Publish to all →", allNetworks: "All 9 networks · Ready to publish", totalLabel: "Total cost", totalAmount: "9€/mo · all networks · X included" },
+    solution: { label: "Why Postera", title: "No limits.<br>No per-channel fees.<br>No excuses.", sub: "Postera centralizes all your publishing in one place — without charging you per channel.", f1title: "Unlimited channels, always", f1text: "TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — all included, even on the 9€ plan.", f2title: "X / Twitter included from day one", f2text: "Most tools skip X or charge extra for it. We include it in every plan — no surcharge, no separate subscription.", f3title: "Pay per post, not per channel", f3text: "9€/month for 100 posts. 29€/month for 1,000 posts. Pay for what you publish, not for what you connect.", f4title: "Built for automation", f4text: "Connect your AI pipeline, Remotion, scripts — and publish without manual intervention across all your networks.", vsBefore: "Before Postera", vsAfter: "With Postera", vsB1: "6 open tabs", vsB2: "$42/mo × 7 channels", vsB3: "X skipped or extra", vsB4: "No bulk scheduling", vsB5: "Reformat every post", vsG1: "1 dashboard", vsG2: "9€/mo flat", vsG3: "X included", vsG4: "Bulk scheduling included", vsG5: "Publish in 1 click", vsSaving: 'Save <strong>$33+/mo</strong> vs Buffer with 7+ channels' },
+    compare: { label: "Comparison", title: "Postera vs the rest", sub: 'Prices calculated for <strong>4 connected channels</strong>.', rowPrice: "Price for 4 channels", rowUnlimited: "Unlimited channels", rowX: "X included", rowTiktok: "TikTok included", rowBulk: "Bulk scheduling", rowVolume: "Volume-based pricing", rowAgency: "Agency / Custom plan", flatUnlimited: "flat, unlimited channels", minPlan: "min plan, regardless of size", standardPlan: "Standard plan", minPlanShort: "min plan", oneSocialSet: "1 social set only" },
+    pricing: { label: "Pricing", title: "Clear. Simple. No surprises.", sub: "Three plans. No hidden fees. Unlimited channels on every plan.", mostPopular: "Most popular", starterName: "Starter", starterVolume: "100 posts · unlimited channels", starterF1: "Unlimited channels", starterF2: " (Twitter) included · 50 posts/mo", starterF3: "TikTok, Instagram, YouTube…", starterF4: "Scheduling & auto-publishing", starterF5: "Essential analytics", starterF6: "Email support", starterCta: "Join the waitlist", starterNote: "✓ X included · up to 50 posts/mo on X", proName: "Pro", earlyBird: "Early Bird — first 100 spots only", proVolume: "1,000 posts · unlimited channels", proF1: "Everything in Starter", proF2: " (Twitter) up to 200 posts/mo", proF3: "Bulk scheduling included", proF4: "Webhooks & integrations", proF5: "Advanced analytics", proF6: "Priority support", proCta: "Join the waitlist", proNote: "✓ X included · up to 200 posts/mo on X", customName: "Custom", customVolume: "Unlimited posts · multi-account", customF1: "Everything in Pro", customF2: "Negotiated post volume", customF3: "Multi-account / agency management", customF4: "White-label available", customF5: "SLA & dedicated support", customF6: "Personalized onboarding", customCta: "Contact us", customNote: "X included · X volume on request", perMonth: "/mo" },
+    survey: { label: "3 questions", title: "Help us build the perfect tool.", sub: "2 minutes to reserve your early access.", q1: "Do you already use a social media scheduler?", q1o1: "Yes, Buffer", q1o2: "Yes, another tool", q1o3: "No, I post manually", q1o4: "No, I automate with code", q2: "How many networks do you post to?", q2o1: "1 to 2 networks", q2o2: "3 to 5 networks", q2o3: "6+ networks", q3: "At 9€/month with unlimited channels, would you switch to Postera?", q3o1: "Yes, immediately", q3o2: "Probably", q3o3: "I need to know more", q3o4: "No", q4: "Your email for early access", emailPlaceholder: "your@email.com", btnNext: "Next →", btnBack: "← Back", btnSubmit: "Reserve my spot ✓", successTitle: "You're on the list!", successSub: "We'll reach out as soon as Postera is ready." },
+    faq: { label: "FAQ", title: "Common questions", q1: "Is X / Twitter really included from 9€?", a1: "Yes, X is included from the Starter plan at 9€/month. You can publish up to 50 posts/month on X — plenty for 3 posts/week. The Pro plan goes up to 200 posts/month on X.", q2: 'Why "unlimited channels" but a post limit?', a2: "Connecting a channel costs nothing — we charge for what you actually publish, not what you connect. That's fairer than charging per channel like Buffer.", q3: "What exactly is the Custom plan?", a3: "The Custom plan is designed for agencies, high-volume creators, or teams. Negotiated post volume, multi-account management, white-label possible, SLA and dedicated support. Reach us at hello@postera.io.", q4: "What is early access?", a4: "Early access members get into Postera before anyone else, at a permanently reduced rate. We build the product with them — your feedback directly shapes which features we prioritize." },
+    footer: { copyright: "Postera" }
+  },
+  fr: {
+    nav: { pricing: "Tarifs", compare: "Comparer", joinBeta: "Rejoindre la bêta →" },
+    hero: { badge: "Bêta ouverte", h1pre: "Publie une fois, sur", sub: 'Un outil, 10+ plateformes — <strong>canaux illimités, sans frais cachés.</strong> Pendant que les autres vous facturent par réseau, Postera vous offre un prix unique et fixe, X inclus.', emailPlaceholder: "votre@email.com", cta: "Rejoindre la liste d'attente →", formNote: "Gratuit · Zéro spam · Accès anticipé garanti", networksLabel: "Compatible avec tous ces réseaux" },
+    pain: { label: "Le problème", title: "Publier partout,<br>c'est l'enfer.", sub: "Vous n'êtes pas sur un seul réseau. Et chaque outil existant vous fait payer cette réalité — en temps, en argent, ou les deux.", p1title: "Jongler avec 6 apps en même temps", p1text: 'Instagram ici, TikTok là, LinkedIn ailleurs. <strong>Sans hub central</strong>, vous perdez des heures à copier-coller, reformater et adapter chaque post pour chaque réseau.', p2title: "Facturé par canal", p2text: 'Buffer facture <strong>6$ par canal</strong>. Hootsuite commence à 99$/mois. Vous voulez juste publier partout — ça ne devrait pas coûter si cher.', p3title: "Aucune vraie automatisation", p3text: 'Publier du contenu en masse ? Vidéos générées par IA, posts en bulk ? Les schedulers existants <strong>ne sont pas conçus pour ça</strong>. Pas d\'automatisation, pas d\'outils en volume, impossible de passer à l\'échelle.' },
+    demo: { label: "Comment ça marche", title: "Du chaos en un seul clic.", sub: "Voici à quoi ressemble la publication sur 5 réseaux — avant et après Postera.", beforeTag: "Sans Postera", step1label: "Instagram + Facebook + LinkedIn", step1tool: 'Buffer → <span class="wf-cost">18$/mois (3 canaux)</span>', step2label: "TikTok + YouTube", step2tool: 'Publication manuelle → <span class="wf-cost">2–3 h/semaine</span>', step3label: "X (twitter)", step3tool: 'Ignoré → <span class="wf-cost">Trop cher à ajouter</span>', realityLabel: "Réalité", realityAmount: "18$+/mois · des heures perdues · 2 réseaux ignorés", afterTag: "Avec Postera", newPost: "Nouveau post", publishBtn: "Publier partout →", allNetworks: "Les 9 réseaux · Prêt à publier", totalLabel: "Coût total", totalAmount: "9€/mois · tous les réseaux · X inclus" },
+    solution: { label: "Pourquoi Postera", title: "Zéro limite.<br>Zéro frais par canal.<br>Zéro excuse.", sub: "Postera centralise toute votre publication en un seul endroit — sans vous facturer par canal.", f1title: "Canaux illimités, toujours", f1text: "TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — tout inclus, même dans le plan à 9€.", f2title: "X / Twitter inclus dès le départ", f2text: "La plupart des outils ignorent X ou le facturent en supplément. Nous l'incluons dans chaque plan — sans surcoût, sans abonnement séparé.", f3title: "Payez par post, pas par canal", f3text: "9€/mois pour 100 posts. 29€/mois pour 1 000 posts. Payez ce que vous publiez, pas ce que vous connectez.", f4title: "Conçu pour l'automatisation", f4text: "Connectez votre pipeline IA, Remotion, vos scripts — et publiez sans intervention manuelle sur tous vos réseaux.", vsBefore: "Avant Postera", vsAfter: "Avec Postera", vsB1: "6 onglets ouverts", vsB2: "42$/mois × 7 canaux", vsB3: "X ignoré ou en supplément", vsB4: "Pas de planification en masse", vsB5: "Reformater chaque post", vsG1: "1 tableau de bord", vsG2: "9€/mois fixe", vsG3: "X inclus", vsG4: "Planification en masse incluse", vsG5: "Publier en 1 clic", vsSaving: 'Économisez <strong>33$+/mois</strong> vs Buffer avec 7+ canaux' },
+    compare: { label: "Comparaison", title: "Postera vs les autres", sub: 'Prix calculés pour <strong>4 canaux connectés</strong>.', rowPrice: "Prix pour 4 canaux", rowUnlimited: "Canaux illimités", rowX: "X inclus", rowTiktok: "TikTok inclus", rowBulk: "Planification en masse", rowVolume: "Tarification au volume", rowAgency: "Plan Agence / Personnalisé", flatUnlimited: "fixe, canaux illimités", minPlan: "plan minimum, quelle que soit la taille", standardPlan: "Plan Standard", minPlanShort: "plan minimum", oneSocialSet: "1 set de réseaux seulement" },
+    pricing: { label: "Tarifs", title: "Clair. Simple. Sans surprises.", sub: "Trois plans. Aucun frais caché. Canaux illimités sur chaque plan.", mostPopular: "Le plus populaire", starterName: "Starter", starterVolume: "100 posts · canaux illimités", starterF1: "Canaux illimités", starterF2: " (Twitter) inclus · 50 posts/mois", starterF3: "TikTok, Instagram, YouTube…", starterF4: "Planification & auto-publication", starterF5: "Analytiques essentielles", starterF6: "Support par email", starterCta: "Rejoindre la liste d'attente", starterNote: "✓ X inclus · jusqu'à 50 posts/mois sur X", proName: "Pro", earlyBird: "Early Bird — 100 premières places seulement", proVolume: "1 000 posts · canaux illimités", proF1: "Tout ce qui est dans Starter", proF2: " (Twitter) jusqu'à 200 posts/mois", proF3: "Planification en masse incluse", proF4: "Webhooks & intégrations", proF5: "Analytiques avancées", proF6: "Support prioritaire", proCta: "Rejoindre la liste d'attente", proNote: "✓ X inclus · jusqu'à 200 posts/mois sur X", customName: "Personnalisé", customVolume: "Posts illimités · multi-compte", customF1: "Tout ce qui est dans Pro", customF2: "Volume de posts négocié", customF3: "Gestion multi-compte / agence", customF4: "White-label disponible", customF5: "SLA & support dédié", customF6: "Onboarding personnalisé", customCta: "Nous contacter", customNote: "X inclus · volume X sur demande", perMonth: "/mois" },
+    survey: { label: "3 questions", title: "Aidez-nous à créer l'outil parfait.", sub: "2 minutes pour réserver votre accès anticipé.", q1: "Utilisez-vous déjà un scheduler de réseaux sociaux ?", q1o1: "Oui, Buffer", q1o2: "Oui, un autre outil", q1o3: "Non, je publie manuellement", q1o4: "Non, j'automatise avec du code", q2: "Sur combien de réseaux publiez-vous ?", q2o1: "1 à 2 réseaux", q2o2: "3 à 5 réseaux", q2o3: "6+ réseaux", q3: "À 9€/mois avec des canaux illimités, passeriez-vous à Postera ?", q3o1: "Oui, immédiatement", q3o2: "Probablement", q3o3: "J'ai besoin d'en savoir plus", q3o4: "Non", q4: "Votre email pour l'accès anticipé", emailPlaceholder: "votre@email.com", btnNext: "Suivant →", btnBack: "← Retour", btnSubmit: "Réserver ma place ✓", successTitle: "Vous êtes sur la liste !", successSub: "Nous vous contacterons dès que Postera sera prêt." },
+    faq: { label: "FAQ", title: "Questions fréquentes", q1: "X / Twitter est vraiment inclus dès 9€ ?", a1: "Oui, X est inclus dès le plan Starter à 9€/mois. Vous pouvez publier jusqu'à 50 posts/mois sur X — largement suffisant pour 3 posts/semaine. Le plan Pro monte jusqu'à 200 posts/mois sur X.", q2: 'Pourquoi "canaux illimités" mais une limite de posts ?', a2: "Connecter un canal ne coûte rien — on vous facture ce que vous publiez réellement, pas ce que vous connectez. C'est bien plus juste que de facturer par canal comme Buffer.", q3: "C'est quoi exactement le plan Personnalisé ?", a3: "Le plan Personnalisé est conçu pour les agences, les créateurs à fort volume ou les équipes. Volume de posts négocié, gestion multi-compte, white-label possible, SLA et support dédié. Contactez-nous à hello@postera.io.", q4: "C'est quoi l'accès anticipé ?", a4: "Les membres en accès anticipé accèdent à Postera avant tout le monde, à un tarif réduit de façon permanente. On construit le produit avec eux — vos retours influencent directement les fonctionnalités que l'on priorise." },
+    footer: { copyright: "Postera" }
+  },
+  es: {
+    nav: { pricing: "Precios", compare: "Comparar", joinBeta: "Unirse a la beta →" },
+    hero: { badge: "Beta abierta", h1pre: "Publica una vez, en", sub: 'Una herramienta, 10+ plataformas — <strong>canales ilimitados, sin tarifas ocultas.</strong> Mientras otros te cobran por red, Postera te ofrece un precio único y fijo, X incluido.', emailPlaceholder: "tu@email.com", cta: "Unirse a la lista de espera →", formNote: "Gratis · Sin spam · Acceso anticipado garantizado", networksLabel: "Compatible con todas estas redes" },
+    pain: { label: "El problema", title: "Publicar en todas partes<br>es una pesadilla.", sub: "No estás en una sola red. Y cada herramienta existente te hace pagar por esa realidad — en tiempo, dinero, o ambos.", p1title: "Haciendo malabarismos con 6 apps", p1text: 'Instagram aquí, TikTok allá, LinkedIn en otro lado. <strong>Sin un hub central</strong>, pierdes horas copiando, reformateando y adaptando cada post para cada red.', p2title: "Cobro por canal", p2text: 'Buffer cobra <strong>$6 por canal</strong>. Hootsuite empieza en $99/mes. Solo quieres publicar en todas partes — no debería costar tanto.', p3title: "Sin automatización real", p3text: '¿Publicar contenido en volumen? ¿Videos generados por IA, posts masivos? Los schedulers existentes <strong>no están hechos para eso</strong>. Sin automatización, sin herramientas masivas, sin forma de escalar.' },
+    demo: { label: "Cómo funciona", title: "Del caos a un solo clic.", sub: "Así es como se ve publicar en 5 redes — antes y después de Postera.", beforeTag: "Sin Postera", step1label: "Instagram + Facebook + LinkedIn", step1tool: 'Buffer → <span class="wf-cost">$18/mes (3 canales)</span>', step2label: "TikTok + YouTube", step2tool: 'Publicación manual → <span class="wf-cost">2–3 h/semana</span>', step3label: "X (twitter)", step3tool: 'Ignorado → <span class="wf-cost">Demasiado caro para agregar</span>', realityLabel: "Realidad", realityAmount: "$18+/mes · horas perdidas · 2 redes ignoradas", afterTag: "Con Postera", newPost: "Nueva publicación", publishBtn: "Publicar en todos →", allNetworks: "Las 9 redes · Listo para publicar", totalLabel: "Costo total", totalAmount: "9€/mes · todas las redes · X incluido" },
+    solution: { label: "Por qué Postera", title: "Sin límites.<br>Sin tarifas por canal.<br>Sin excusas.", sub: "Postera centraliza toda tu publicación en un solo lugar — sin cobrarte por canal.", f1title: "Canales ilimitados, siempre", f1text: "TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — todo incluido, incluso en el plan de 9€.", f2title: "X / Twitter incluido desde el primer día", f2text: "La mayoría de las herramientas ignoran X o lo cobran como extra. Nosotros lo incluimos en cada plan — sin recargo, sin suscripción separada.", f3title: "Paga por post, no por canal", f3text: "9€/mes por 100 posts. 29€/mes por 1.000 posts. Paga por lo que publicas, no por lo que conectas.", f4title: "Diseñado para la automatización", f4text: "Conecta tu pipeline de IA, Remotion, tus scripts — y publica sin intervención manual en todas tus redes.", vsBefore: "Antes de Postera", vsAfter: "Con Postera", vsB1: "6 pestañas abiertas", vsB2: "$42/mes × 7 canales", vsB3: "X ignorado o con extra", vsB4: "Sin programación masiva", vsB5: "Reformatear cada post", vsG1: "1 panel de control", vsG2: "9€/mes fijo", vsG3: "X incluido", vsG4: "Programación masiva incluida", vsG5: "Publicar en 1 clic", vsSaving: 'Ahorra <strong>$33+/mes</strong> vs Buffer con 7+ canales' },
+    compare: { label: "Comparación", title: "Postera vs los demás", sub: 'Precios calculados para <strong>4 canales conectados</strong>.', rowPrice: "Precio para 4 canales", rowUnlimited: "Canales ilimitados", rowX: "X incluido", rowTiktok: "TikTok incluido", rowBulk: "Programación masiva", rowVolume: "Precios por volumen", rowAgency: "Plan Agencia / Personalizado", flatUnlimited: "fijo, canales ilimitados", minPlan: "plan mínimo, sin importar el tamaño", standardPlan: "Plan Estándar", minPlanShort: "plan mínimo", oneSocialSet: "Solo 1 set de redes sociales" },
+    pricing: { label: "Precios", title: "Claro. Simple. Sin sorpresas.", sub: "Tres planes. Sin tarifas ocultas. Canales ilimitados en cada plan.", mostPopular: "El más popular", starterName: "Starter", starterVolume: "100 posts · canales ilimitados", starterF1: "Canales ilimitados", starterF2: " (Twitter) incluido · 50 posts/mes", starterF3: "TikTok, Instagram, YouTube…", starterF4: "Programación y autopublicación", starterF5: "Analíticas esenciales", starterF6: "Soporte por email", starterCta: "Unirse a la lista de espera", starterNote: "✓ X incluido · hasta 50 posts/mes en X", proName: "Pro", earlyBird: "Early Bird — solo las primeras 100 plazas", proVolume: "1.000 posts · canales ilimitados", proF1: "Todo lo del Starter", proF2: " (Twitter) hasta 200 posts/mes", proF3: "Programación masiva incluida", proF4: "Webhooks e integraciones", proF5: "Analíticas avanzadas", proF6: "Soporte prioritario", proCta: "Unirse a la lista de espera", proNote: "✓ X incluido · hasta 200 posts/mes en X", customName: "Personalizado", customVolume: "Posts ilimitados · multi-cuenta", customF1: "Todo lo del Pro", customF2: "Volumen de posts negociado", customF3: "Gestión multi-cuenta / agencia", customF4: "White-label disponible", customF5: "SLA y soporte dedicado", customF6: "Onboarding personalizado", customCta: "Contáctanos", customNote: "X incluido · volumen de X bajo petición", perMonth: "/mes" },
+    survey: { label: "3 preguntas", title: "Ayúdanos a construir la herramienta perfecta.", sub: "2 minutos para reservar tu acceso anticipado.", q1: "¿Ya usas un scheduler de redes sociales?", q1o1: "Sí, Buffer", q1o2: "Sí, otra herramienta", q1o3: "No, publico manualmente", q1o4: "No, automatizo con código", q2: "¿En cuántas redes publicas?", q2o1: "1 a 2 redes", q2o2: "3 a 5 redes", q2o3: "6+ redes", q3: "A 9€/mes con canales ilimitados, ¿cambiarías a Postera?", q3o1: "Sí, inmediatamente", q3o2: "Probablemente", q3o3: "Necesito saber más", q3o4: "No", q4: "Tu email para el acceso anticipado", emailPlaceholder: "tu@email.com", btnNext: "Siguiente →", btnBack: "← Volver", btnSubmit: "Reservar mi plaza ✓", successTitle: "¡Estás en la lista!", successSub: "Te contactaremos en cuanto Postera esté listo." },
+    faq: { label: "FAQ", title: "Preguntas frecuentes", q1: "¿X / Twitter está realmente incluido desde 9€?", a1: "Sí, X está incluido desde el plan Starter a 9€/mes. Puedes publicar hasta 50 posts/mes en X — suficiente para 3 posts/semana. El plan Pro llega hasta 200 posts/mes en X.", q2: '¿Por qué "canales ilimitados" pero un límite de posts?', a2: "Conectar un canal no cuesta nada — cobramos por lo que realmente publicas, no por lo que conectas. Es más justo que cobrar por canal como Buffer.", q3: "¿Qué es exactamente el plan Personalizado?", a3: "El plan Personalizado está diseñado para agencias, creadores de alto volumen o equipos. Volumen de posts negociado, gestión multi-cuenta, white-label posible, SLA y soporte dedicado. Escríbenos a hello@postera.io.", q4: "¿Qué es el acceso anticipado?", a4: "Los miembros con acceso anticipado entran a Postera antes que nadie, a un precio reducido de forma permanente. Construimos el producto con ellos — tu feedback moldea directamente las funcionalidades que priorizamos." },
+    footer: { copyright: "Postera" }
+  },
+  'pt-BR': {
+    nav: { pricing: "Preços", compare: "Comparar", joinBeta: "Entrar na beta →" },
+    hero: { badge: "Beta aberta", h1pre: "Publique uma vez, em", sub: 'Uma ferramenta, 10+ plataformas — <strong>canais ilimitados, sem taxas escondidas.</strong> Enquanto os outros cobram por rede, o Postera oferece um preço único e fixo, X incluído.', emailPlaceholder: "seu@email.com", cta: "Entrar na lista de espera →", formNote: "Grátis · Sem spam · Acesso antecipado garantido", networksLabel: "Funciona com todas essas redes" },
+    pain: { label: "O problema", title: "Publicar em todo lugar<br>é um pesadelo.", sub: "Você não está em apenas uma rede. E toda ferramenta existente faz você pagar por essa realidade — em tempo, dinheiro, ou ambos.", p1title: "Malabarismo com 6 apps ao mesmo tempo", p1text: 'Instagram aqui, TikTok ali, LinkedIn em outro lugar. <strong>Sem um hub central</strong>, você perde horas copiando, reformatando e adaptando cada post para cada rede.', p2title: "Cobrado por canal", p2text: 'O Buffer cobra <strong>$6 por canal</strong>. O Hootsuite começa em $99/mês. Você só quer publicar em todo lugar — não deveria custar tanto.', p3title: "Sem automação de verdade", p3text: 'Publicar conteúdo em volume? Vídeos gerados por IA, posts em massa? Os schedulers existentes <strong>não foram feitos para isso</strong>. Sem automação, sem ferramentas em massa, sem como escalar.' },
+    demo: { label: "Como funciona", title: "Do caos para um único clique.", sub: "É assim que fica publicar em 5 redes — antes e depois do Postera.", beforeTag: "Sem o Postera", step1label: "Instagram + Facebook + LinkedIn", step1tool: 'Buffer → <span class="wf-cost">$18/mês (3 canais)</span>', step2label: "TikTok + YouTube", step2tool: 'Publicação manual → <span class="wf-cost">2–3 h/semana</span>', step3label: "X (twitter)", step3tool: 'Ignorado → <span class="wf-cost">Caro demais para adicionar</span>', realityLabel: "Realidade", realityAmount: "$18+/mês · horas desperdiçadas · 2 redes ignoradas", afterTag: "Com o Postera", newPost: "Novo post", publishBtn: "Publicar em todos →", allNetworks: "Todas as 9 redes · Pronto para publicar", totalLabel: "Custo total", totalAmount: "9€/mês · todas as redes · X incluído" },
+    solution: { label: "Por que o Postera", title: "Sem limites.<br>Sem taxas por canal.<br>Sem desculpas.", sub: "O Postera centraliza toda a sua publicação em um só lugar — sem cobrar por canal.", f1title: "Canais ilimitados, sempre", f1text: "TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — tudo incluído, mesmo no plano de 9€.", f2title: "X / Twitter incluído desde o primeiro dia", f2text: "A maioria das ferramentas ignora o X ou cobra a mais por ele. A gente inclui em todos os planos — sem taxa extra, sem assinatura separada.", f3title: "Pague por post, não por canal", f3text: "9€/mês por 100 posts. 29€/mês por 1.000 posts. Pague pelo que você publica, não pelo que você conecta.", f4title: "Feito para automação", f4text: "Conecte seu pipeline de IA, Remotion, scripts — e publique sem intervenção manual em todas as suas redes.", vsBefore: "Antes do Postera", vsAfter: "Com o Postera", vsB1: "6 abas abertas", vsB2: "$42/mês × 7 canais", vsB3: "X ignorado ou com cobrança extra", vsB4: "Sem agendamento em massa", vsB5: "Reformatar cada post", vsG1: "1 painel de controle", vsG2: "9€/mês fixo", vsG3: "X incluído", vsG4: "Agendamento em massa incluído", vsG5: "Publicar em 1 clique", vsSaving: 'Economize <strong>$33+/mês</strong> vs Buffer com 7+ canais' },
+    compare: { label: "Comparação", title: "Postera vs os outros", sub: 'Preços calculados para <strong>4 canais conectados</strong>.', rowPrice: "Preço para 4 canais", rowUnlimited: "Canais ilimitados", rowX: "X incluído", rowTiktok: "TikTok incluído", rowBulk: "Agendamento em massa", rowVolume: "Preços por volume", rowAgency: "Plano Agência / Personalizado", flatUnlimited: "fixo, canais ilimitados", minPlan: "plano mínimo, independente do tamanho", standardPlan: "Plano Standard", minPlanShort: "plano mínimo", oneSocialSet: "Apenas 1 conjunto de redes" },
+    pricing: { label: "Preços", title: "Claro. Simples. Sem surpresas.", sub: "Três planos. Sem taxas escondidas. Canais ilimitados em todos os planos.", mostPopular: "Mais popular", starterName: "Starter", starterVolume: "100 posts · canais ilimitados", starterF1: "Canais ilimitados", starterF2: " (Twitter) incluído · 50 posts/mês", starterF3: "TikTok, Instagram, YouTube…", starterF4: "Agendamento e autopublicação", starterF5: "Análises essenciais", starterF6: "Suporte por email", starterCta: "Entrar na lista de espera", starterNote: "✓ X incluído · até 50 posts/mês no X", proName: "Pro", earlyBird: "Early Bird — apenas as primeiras 100 vagas", proVolume: "1.000 posts · canais ilimitados", proF1: "Tudo do Starter", proF2: " (Twitter) até 200 posts/mês", proF3: "Agendamento em massa incluído", proF4: "Webhooks e integrações", proF5: "Análises avançadas", proF6: "Suporte prioritário", proCta: "Entrar na lista de espera", proNote: "✓ X incluído · até 200 posts/mês no X", customName: "Personalizado", customVolume: "Posts ilimitados · multi-conta", customF1: "Tudo do Pro", customF2: "Volume de posts negociado", customF3: "Gestão multi-conta / agência", customF4: "White-label disponível", customF5: "SLA e suporte dedicado", customF6: "Onboarding personalizado", customCta: "Fale conosco", customNote: "X incluído · volume de X sob consulta", perMonth: "/mês" },
+    survey: { label: "3 perguntas", title: "Ajude-nos a construir a ferramenta perfeita.", sub: "2 minutos para reservar seu acesso antecipado.", q1: "Você já usa um scheduler de redes sociais?", q1o1: "Sim, Buffer", q1o2: "Sim, outra ferramenta", q1o3: "Não, publico manualmente", q1o4: "Não, automatizo com código", q2: "Em quantas redes você publica?", q2o1: "1 a 2 redes", q2o2: "3 a 5 redes", q2o3: "6+ redes", q3: "A 9€/mês com canais ilimitados, você mudaria para o Postera?", q3o1: "Sim, imediatamente", q3o2: "Provavelmente", q3o3: "Preciso saber mais", q3o4: "Não", q4: "Seu email para acesso antecipado", emailPlaceholder: "seu@email.com", btnNext: "Próximo →", btnBack: "← Voltar", btnSubmit: "Reservar minha vaga ✓", successTitle: "Você está na lista!", successSub: "Entraremos em contato assim que o Postera estiver pronto." },
+    faq: { label: "FAQ", title: "Perguntas frequentes", q1: "X / Twitter está realmente incluído a partir de 9€?", a1: "Sim, o X está incluído desde o plano Starter a 9€/mês. Você pode publicar até 50 posts/mês no X — mais do que suficiente para 3 posts/semana. O plano Pro vai até 200 posts/mês no X.", q2: 'Por que "canais ilimitados" mas um limite de posts?', a2: "Conectar um canal não custa nada — cobramos pelo que você realmente publica, não pelo que você conecta. É mais justo do que cobrar por canal como o Buffer.", q3: "O que é exatamente o plano Personalizado?", a3: "O plano Personalizado é feito para agências, criadores de alto volume ou equipes. Volume de posts negociado, gestão multi-conta, white-label possível, SLA e suporte dedicado. Fale com a gente em hello@postera.io.", q4: "O que é o acesso antecipado?", a4: "Os membros com acesso antecipado entram no Postera antes de todo mundo, com um preço reduzido de forma permanente. Construímos o produto com eles — seu feedback molda diretamente as funcionalidades que priorizamos." },
+    footer: { copyright: "Postera" }
+  },
+  de: {
+    nav: { pricing: "Preise", compare: "Vergleichen", joinBeta: "Beta beitreten →" },
+    hero: { badge: "Offene Beta", h1pre: "Einmal posten, auf", sub: 'Ein Tool, 10+ Plattformen — <strong>unbegrenzte Kanäle, keine versteckten Gebühren.</strong> Während andere dich pro Netzwerk abrechnen, bietet Postera einen einzigen Festpreis, X inklusive.', emailPlaceholder: "deine@email.com", cta: "Warteliste beitreten →", formNote: "Kostenlos · Kein Spam · Frühzugang garantiert", networksLabel: "Funktioniert mit all diesen Netzwerken" },
+    pain: { label: "Das Problem", title: "Überall zu veröffentlichen<br>ist ein Alptraum.", sub: "Du bist nicht nur auf einem Netzwerk. Und jedes bestehende Tool lässt dich für diese Realität zahlen — in Zeit, Geld oder beidem.", p1title: "6 Apps gleichzeitig jonglieren", p1text: 'Instagram hier, TikTok da, LinkedIn woanders. <strong>Ohne zentrales Hub</strong> verschwendest du Stunden mit Kopieren, Neuformatieren und Anpassen jedes Posts für jedes Netzwerk.', p2title: "Abrechnung pro Kanal", p2text: 'Buffer berechnet <strong>$6 pro Kanal</strong>. Hootsuite startet bei $99/Monat. Du willst einfach überall posten — das sollte nicht so viel kosten.', p3title: "Keine echte Automatisierung", p3text: 'Inhalte in großem Volumen veröffentlichen? KI-generierte Videos, Massenpostings? Bestehende Scheduler <strong>sind nicht dafür gebaut</strong>. Keine Automatisierung, keine Bulk-Tools, keine Möglichkeit zu skalieren.' },
+    demo: { label: "So funktioniert es", title: "Vom Chaos zum Einzel-Klick.", sub: "So sieht das Veröffentlichen auf 5 Netzwerken aus — vor und nach Postera.", beforeTag: "Ohne Postera", step1label: "Instagram + Facebook + LinkedIn", step1tool: 'Buffer → <span class="wf-cost">$18/Monat (3 Kanäle)</span>', step2label: "TikTok + YouTube", step2tool: 'Manuelles Posten → <span class="wf-cost">2–3 Std./Woche</span>', step3label: "X (twitter)", step3tool: 'Übersprungen → <span class="wf-cost">Zu teuer zum Hinzufügen</span>', realityLabel: "Realität", realityAmount: "$18+/Monat · verschwendete Stunden · 2 ignorierte Netzwerke", afterTag: "Mit Postera", newPost: "Neuer Post", publishBtn: "Überall veröffentlichen →", allNetworks: "Alle 9 Netzwerke · Bereit zum Veröffentlichen", totalLabel: "Gesamtkosten", totalAmount: "9€/Monat · alle Netzwerke · X inklusive" },
+    solution: { label: "Warum Postera", title: "Keine Limits.<br>Keine Kanal-Gebühren.<br>Keine Ausreden.", sub: "Postera zentralisiert all deine Veröffentlichungen an einem Ort — ohne dich pro Kanal zu berechnen.", f1title: "Unbegrenzte Kanäle, immer", f1text: "TikTok, Instagram, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky — alles inklusive, sogar im 9€-Plan.", f2title: "X / Twitter von Anfang an dabei", f2text: "Die meisten Tools ignorieren X oder berechnen extra dafür. Wir schließen es in jeden Plan ein — kein Aufpreis, kein separates Abonnement.", f3title: "Pro Post bezahlen, nicht pro Kanal", f3text: "9€/Monat für 100 Posts. 29€/Monat für 1.000 Posts. Zahle für das, was du veröffentlichst, nicht für das, was du verbindest.", f4title: "Für Automatisierung gebaut", f4text: "Verbinde deine KI-Pipeline, Remotion, Skripte — und veröffentliche ohne manuelle Eingriffe auf all deinen Netzwerken.", vsBefore: "Vor Postera", vsAfter: "Mit Postera", vsB1: "6 offene Tabs", vsB2: "$42/Monat × 7 Kanäle", vsB3: "X übersprungen oder extra", vsB4: "Kein Massen-Scheduling", vsB5: "Jeden Post neu formatieren", vsG1: "1 Dashboard", vsG2: "9€/Monat pauschal", vsG3: "X inklusive", vsG4: "Massen-Scheduling inklusive", vsG5: "Mit 1 Klick veröffentlichen", vsSaving: '<strong>$33+/Monat</strong> sparen vs. Buffer mit 7+ Kanälen' },
+    compare: { label: "Vergleich", title: "Postera vs. die Konkurrenz", sub: 'Preise berechnet für <strong>4 verbundene Kanäle</strong>.', rowPrice: "Preis für 4 Kanäle", rowUnlimited: "Unbegrenzte Kanäle", rowX: "X inklusive", rowTiktok: "TikTok inklusive", rowBulk: "Massen-Scheduling", rowVolume: "Volumenbasierte Preise", rowAgency: "Agentur / Individueller Plan", flatUnlimited: "pauschal, unbegrenzte Kanäle", minPlan: "Mindestplan, unabhängig von der Größe", standardPlan: "Standard-Plan", minPlanShort: "Mindestplan", oneSocialSet: "Nur 1 Social-Set" },
+    pricing: { label: "Preise", title: "Klar. Einfach. Keine Überraschungen.", sub: "Drei Pläne. Keine versteckten Gebühren. Unbegrenzte Kanäle in jedem Plan.", mostPopular: "Am beliebtesten", starterName: "Starter", starterVolume: "100 Posts · unbegrenzte Kanäle", starterF1: "Unbegrenzte Kanäle", starterF2: " (Twitter) inklusive · 50 Posts/Monat", starterF3: "TikTok, Instagram, YouTube…", starterF4: "Scheduling & Auto-Publishing", starterF5: "Grundlegende Analysen", starterF6: "E-Mail-Support", starterCta: "Warteliste beitreten", starterNote: "✓ X inklusive · bis zu 50 Posts/Monat auf X", proName: "Pro", earlyBird: "Early Bird — nur die ersten 100 Plätze", proVolume: "1.000 Posts · unbegrenzte Kanäle", proF1: "Alles aus Starter", proF2: " (Twitter) bis zu 200 Posts/Monat", proF3: "Massen-Scheduling inklusive", proF4: "Webhooks & Integrationen", proF5: "Erweiterte Analysen", proF6: "Prioritäts-Support", proCta: "Warteliste beitreten", proNote: "✓ X inklusive · bis zu 200 Posts/Monat auf X", customName: "Individuell", customVolume: "Unbegrenzte Posts · Multi-Account", customF1: "Alles aus Pro", customF2: "Verhandeltes Post-Volumen", customF3: "Multi-Account / Agentur-Management", customF4: "White-Label verfügbar", customF5: "SLA & dedizierter Support", customF6: "Personalisiertes Onboarding", customCta: "Kontaktiere uns", customNote: "X inklusive · X-Volumen auf Anfrage", perMonth: "/Monat" },
+    survey: { label: "3 Fragen", title: "Hilf uns, das perfekte Tool zu bauen.", sub: "2 Minuten, um deinen Frühzugang zu reservieren.", q1: "Nutzt du bereits einen Social-Media-Scheduler?", q1o1: "Ja, Buffer", q1o2: "Ja, ein anderes Tool", q1o3: "Nein, ich poste manuell", q1o4: "Nein, ich automatisiere mit Code", q2: "Auf wie vielen Netzwerken postest du?", q2o1: "1 bis 2 Netzwerke", q2o2: "3 bis 5 Netzwerke", q2o3: "6+ Netzwerke", q3: "Für 9€/Monat mit unbegrenzten Kanälen — würdest du zu Postera wechseln?", q3o1: "Ja, sofort", q3o2: "Wahrscheinlich", q3o3: "Ich brauche mehr Informationen", q3o4: "Nein", q4: "Deine E-Mail für den Frühzugang", emailPlaceholder: "deine@email.com", btnNext: "Weiter →", btnBack: "← Zurück", btnSubmit: "Platz reservieren ✓", successTitle: "Du stehst auf der Liste!", successSub: "Wir melden uns, sobald Postera bereit ist." },
+    faq: { label: "FAQ", title: "Häufige Fragen", q1: "Ist X / Twitter wirklich ab 9€ dabei?", a1: "Ja, X ist ab dem Starter-Plan für 9€/Monat inklusive. Du kannst bis zu 50 Posts/Monat auf X veröffentlichen — mehr als genug für 3 Posts/Woche. Der Pro-Plan kommt auf bis zu 200 Posts/Monat auf X.", q2: 'Warum "unbegrenzte Kanäle", aber ein Post-Limit?', a2: "Einen Kanal zu verbinden kostet nichts — wir berechnen, was du tatsächlich veröffentlichst, nicht was du verbindest. Das ist fairer als die Abrechnung pro Kanal wie bei Buffer.", q3: "Was genau ist der Individuelle Plan?", a3: "Der Individuelle Plan ist für Agenturen, Hochvolumen-Creator oder Teams konzipiert. Verhandeltes Post-Volumen, Multi-Account-Management, White-Label möglich, SLA und dedizierter Support. Erreich uns unter hello@postera.io.", q4: "Was ist Frühzugang?", a4: "Frühzugangs-Mitglieder erhalten Zugang zu Postera vor allen anderen, zu einem dauerhaft reduzierten Preis. Wir entwickeln das Produkt gemeinsam mit ihnen — dein Feedback beeinflusst direkt, welche Funktionen wir priorisieren." },
+    footer: { copyright: "Postera" }
+  }
+};
+
+  function i18nGet(obj, path) {
+    return path.split('.').reduce((o, k) => (o ? o[k] : undefined), obj);
+  }
+  function applyLang(lang) {
+    const t = translations[lang] || translations.en;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const v = i18nGet(t, el.dataset.i18n);
+      if (v != null) el.textContent = v;
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const v = i18nGet(t, el.dataset.i18nHtml);
+      if (v != null) el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const v = i18nGet(t, el.dataset.i18nPlaceholder);
+      if (v != null) el.placeholder = v;
+    });
+    document.documentElement.lang = lang.split('-')[0];
+    const labels = { en:'🇬🇧 English', fr:'🇫🇷 Français', es:'🇪🇸 Español', 'pt-BR':'🇧🇷 Português (BR)', de:'🇩🇪 Deutsch' };
+    const btn = document.getElementById('lang-btn');
+    if (btn) btn.innerHTML = (labels[lang] || labels.en) + ' <span class="lang-arrow">▾</span>';
+    document.querySelectorAll('.lang-option').forEach(o => o.classList.toggle('active', o.dataset.lang === lang));
+    localStorage.setItem('postera-lang', lang);
+  }
+  function toggleLangDropdown() {
+    document.getElementById('lang-dropdown').classList.toggle('open');
+    document.getElementById('lang-btn').classList.toggle('open');
+  }
+  function selectLang(lang) {
+    applyLang(lang);
+    document.getElementById('lang-dropdown').classList.remove('open');
+    document.getElementById('lang-btn').classList.remove('open');
+  }
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.lang-switcher')) {
+      document.getElementById('lang-dropdown')?.classList.remove('open');
+      document.getElementById('lang-btn')?.classList.remove('open');
+    }
+  });
+  // Auto-detect language
+  (function() {
+    const supported = ['en','fr','es','pt-BR','de'];
+    const saved = localStorage.getItem('postera-lang');
+    if (saved && supported.includes(saved)) { if (saved !== 'en') applyLang(saved); return; }
+    const br = (navigator.language || navigator.userLanguage || 'en');
+    let lang = 'en';
+    if (supported.includes(br)) lang = br;
+    else { const p = br.split('-')[0]; const m = supported.find(l => l.startsWith(p)); if (m) lang = m; }
+    if (lang !== 'en') applyLang(lang);
+  })();
 </script>
 </body>
 </html>
